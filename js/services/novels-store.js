@@ -1,6 +1,6 @@
 /**
  * novels-store.js — Lazy Chapter Loader & Local Reading Progress Persistence
- * Keeps initial bundle light while serving all 414 bilingual chapters (AR/EN) on demand.
+ * Keeps initial bundle light while serving all 392 bilingual chapters (AR/EN) on demand.
  */
 
 const PROGRESS_KEY = 'moryjin_hub_reader_progress_v1';

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 23,
+  "number": 23,
   "title": "The Archive Margin",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "Waking after a bitter night brings no trumpet call; it brings only that first sharp lungful reminding you your ribs still owe breath for the day.",
   "epigraph_source": "— Knife-Carved Line on a Watchhouse Peg —",
+  "word_count": 2714,
   "paragraphs": [
     "Heeding the gray-templed youth’s warning at the Third Arch fork, they shunned the eastern gate, tucked their father’s amber weight and both house keys beneath Ren’s herb pack, then went home to the river house at the close of their first year; on that earliest morning before they entered the great city—before their path had crossed Nader’s stalls, Cain’s tether, Lina’s inn, or Jaber’s sluiceways—dawn broke in uncommon stillness over Shin and Ren alone with the open road ahead. The boy awoke before dawn, while the walls still fancied that the dark had not yet run its course.",
     "The roof they had mended throughout the turn of that year held fast above him, and the plaster bearing the imprint of their palms wept water no longer. Beside the casement, Ren slept curled upon a timber chair, her head tilted to one side, the ancient spoon resting limp in her fingers. He could not fathom how she had come to sit there. The last thing he recalled was chalking the positions of the root upon the masonry, then catching Ren murmuring words he could not decipher, after which slumber had claimed him.",
@@ -202,6 +204,5 @@
     "He smiled, clamping his lips shut on the word before it could slip free.",
     "Outside, the river ran in its usual bed, and the pale vein on the rock stayed put without creeping closer. No promise of safety—just one day where the Garden didn't grow, their house didn't fall, and Shin learned stepping back could carry him forward.",
     "Back in the city archive, Ous inked a single note in the ledger’s margin—*Obliteration failed to wipe out all witnesses*—before shutting the leather cover and pinching out his lamp, certain that the trace the siblings had carried into his reading room would not stay bound to the shelves for long."
-  ],
-  "word_count": 2688
+  ]
 }

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 56,
+  "number": 56,
   "title": "The Brass Paperweight",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3356,
   "paragraphs": [
     "Even after the road to the Blood Emperor’s Garden sealed shut, the city’s trouble lingered in every ward.",
     "The stone pillars ceased their upward thrust, though several remained standing beside the canals. In the streets the white water dried away, leaving behind luminous crusts along the masonry that resisted every scrubbing brush. Little by little, the doors returned to recognizing their masters—yet neither all of them nor at all hours. The door of Nader’s shop would swing wide for patrons only to slam shut in his own face at odd moments; the gate of the Eastern Quarter demanded two deliberate knocks before yielding; and the house by the river continued to unlatch of its own accord on nights when the wind blew from the quarter of the Garden.",
@@ -175,6 +177,5 @@
     "Still, it shifted how brother and sister would walk into coming years: Shin wouldn't chase every hazard just to prove nerve, and Ren wouldn't read every pale fixation to prove foresight. They would drill, blunder, call witnesses, and leave doors barred until certain what waited behind wood.",
     "High above, the Eternal Rift kept enfolding the world, the Abyss yawned behind its scar, and in a distant quarter the Blood Emperor's Garden widened its bounds.",
     "Shin leaned the mended pine plank against the plaster, only for the brass paperweight atop the open ledger to slide across the vellum by itself, halting over a fresh line Gohan had never inked: *Three years remain before the census of names.*"
-  ],
-  "word_count": 3356
+  ]
 }

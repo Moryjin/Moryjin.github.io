@@ -1,10 +1,12 @@
 {
-  "chapter_number": 39,
+  "number": 39,
   "title": "Clay Vessels",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "Those who cook for tired companions rarely lecture on pinch or ladle; they set the earthenware bowl on bare planks and let rising steam speak.",
   "epigraph_source": "— Timber-Camp Remark —",
+  "word_count": 4949,
   "paragraphs": [
     "Ren dreaded her training most when it succeeded.",
     "When a drill miscarried, she knew precisely where to turn her eyes: toward the scorched sand, the spilled water, or the tremor in her own wrist. Success, by contrast, unlatched a door she had no notion how to bar. Every time a wind-current answered the crook of her finger, she felt as though the valley had loaned her an unmeasured weight and immediately begun demanding interest before she understood what she held.",
@@ -237,6 +239,5 @@
     "It was the utmost concession she could offer, and the girl made no attempt to press for a softer word. She gave a single nod of gratitude and returned to her place beside the kettle.",
     "At sundown Ren laid wooden lids over all three clay vessels, deferring the sky’s question until her hands could meet it without fear—choosing an hour when knowledge stopped causing collateral harm.",
     "High above the city roofs, the Eternal Rift stretched like an unsleeping wound; beneath the courtyard flagstones the wet earth chilled, the water in the clay basin stilled, and under its wooden lid the quartz stone pulsed with a faint vein warning that the night's watch was not over."
-  ],
-  "word_count": 4924
+  ]
 }

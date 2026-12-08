@@ -1,10 +1,12 @@
 {
-  "chapter_number": 9,
+  "number": 9,
   "title": "Smoke Against the Wind",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3439,
   "paragraphs": [
     "Nobody touched that black upstairs door that very night after Gohan slipped away and Ren pulled the severed warning-cord and stamped iron survey peg out of the bank mud before bolting inside. Dead weight had to serve. Pine chair dragged across oak landing planks, ash tool-box wedged square under bruised rails, flat gray hearthstone balanced heavy atop scuffed lids so dark hinges stayed trapped down one cold stairwell corner instead of stalking freely behind tired eyelids past midnight.",
     "Shin rubbed his aching forearms after hauling the heavy tool-box upstairs and muttered flatly, “If that wood swings open on its own again, at least the hearthstone crashing down will wake us. Yeah, I’m scared after what we saw up there; you’d have to be crazy not to be.”",
@@ -101,6 +103,5 @@
     "Dropping the window bolt, he glanced over his shoulder. “Tomorrow we check the yard stakes and write to Gohan at first light.”",
     "Ren smothered the embers with dead ash. “We leave a short note at the abandoned mill at dawn. Easier than chasing him through that fog.”",
     "Shin nodded and rammed the heavy oak door-bar home; Ren set her bone knife and dried-fish bundle beside her bunk as cold autumn rain drummed across the courtyard stones and washed the mud road clean."
-  ],
-  "word_count": 3439
+  ]
 }

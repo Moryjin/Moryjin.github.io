@@ -1,10 +1,12 @@
 {
-  "chapter_number": 27,
+  "number": 27,
   "title": "The First Antithesis",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3966,
   "paragraphs": [
     "Dawn broke across a shut black door.",
     "It remained wedged in the house’s outer wall between two ashlar blocks Shin knew had been joined solid before their journey to the city. It had neither latch, nor hinges, nor any chink into which a wooden knife might be driven. It looked less mortared into the masonry than as if the stones themselves had suddenly remembered it possessed a door.",
@@ -238,6 +240,5 @@
     "Glancing over at Ren beside Lina’s stall, he heard her steady promise to wait there and enter only if he couldn’t answer why he called—and gave a single nod.",
     "The boy crossed the yard gate alone and tightened his fingers around the notched wooden hilt.",
     "Shin glanced once down the lane leading toward the river, where the pale gray inscription rested silent across the face of the black door, then turned his eyes back to the timber-and-earth yard and raised his scarred practice hilt for the first stance."
-  ],
-  "word_count": 3966
+  ]
 }

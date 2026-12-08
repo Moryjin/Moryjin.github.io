@@ -1,10 +1,12 @@
 {
-  "chapter_number": 37,
+  "number": 37,
   "title": "A Bell-less Fellowship",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3988,
   "paragraphs": [
     "The message arrived with a hunched figure ducking beneath a rain-soaked hood whose features remained wholly hidden in the dusk.",
     "He stepped across the threshold before sundown with trembling hands, pulling the heavy cloth low as he claimed the darkest corner away from the window. Leaving his travel-stained coat buckled and calling for neither bread nor broth, he pressed his palm flat against his breastbone each time a boot scraped by the door—hunched like a man who had spent months checking, hour by hour, that his own body still belonged to him in taut, guarded silence.",
@@ -165,6 +167,5 @@
     "“I used to believe stopping meant weakness,” Salem murmured a pace aft.",
     "“And here I thought charging straight ahead made you brave,” the boy replied, hitching the hemp rope onto his shoulder. “Turns out running forward or back can both be stupid if you don’t know whose road you’re on.”",
     "They pressed onward along the outer lane in a deliberate counter-surveillance feint planned with Cain and Gohan to flush out the sect’s watchers posted around the inn—staging a public departure so they could circle back to the yard after dark for their final two days of preparation before entering the city. At their backs stayed the leaning tavern banner, their riverside dwelling, the green shoot by the fence, and the single drop trembling beneath the cottage threshold. Ahead stretched an uncharted highway, a vanished settlement styled a garden after its erasure, and a Bell-less Order that knew how to make paper hunt living men. Twenty paces behind their file, the hostelry's watch-lantern winked out all at once; their feint had flushed the trackers from cover, yet the shadows gathering at the fork outnumbered Gohan's tally as the eastern bend swallowed the crunch of their boots."
-  ],
-  "word_count": 3988
+  ]
 }

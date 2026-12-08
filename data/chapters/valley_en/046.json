@@ -1,10 +1,12 @@
 {
-  "chapter_number": 46,
+  "number": 46,
   "title": "The Inn Lantern",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 4560,
   "paragraphs": [
     "At sunrise steam rose off the lentil pot in Lina’s kitchen, Shin hung his oil-stained jacket on the same peg by the door, and Ren set a bundle of wild herbs on the stone shelf without knocking.",
     "Month by month, household habits had seeped into the city lanes: a shopkeeper who knew the boy’s face, an innkeeper who remembered Ren’s orders, a courtyard slab where Cain leaned his sword, a garret casement where Gohan tracked the Rift—a makeshift order that kept them from starting from scratch each dawn.",
@@ -250,6 +252,5 @@
     "They marched along the canal road while salted brine still seeped from the wall sluices, passing a distant watchman who held his unlit lantern still and counted their boots into the mist.",
     "As for the city, it remained beneath the light, bearing a scarlet line encircling a void, waiting for their return not as legendary saviors, but as living witnesses to all they had been powerless to save.",
     "Down in the lower lane the baker fired his brick oven ahead of sunrise, sending the warm smell of rising dough across the damp cobbles as Lina hooked a fresh tallow lantern beside the inn door."
-  ],
-  "word_count": 4560
+  ]
 }

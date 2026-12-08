@@ -43,7 +43,7 @@ export const COPY = {
 
     featuredNovelsEyebrow: 'الجناح الثاني · عالم الموري فيرس',
     featuredNovelsTitle: 'الروايات الثلاث الكاملة (عربي + إنجليزي)',
-    featuredNovelsDesc: 'أكثر من 1.15 مليون كلمة عبر 12 أركاً و 207 فصول مزدوجة اللغة — تُحمّل كل صفحة عند الطلب فقط لتبقى البوابة خفيفة وفورية.',
+    featuredNovelsDesc: 'أكثر من 1.12 مليون كلمة عبر 12 أركاً و 196 فصلاً مزدوج اللغة — تُحمّل كل صفحة عند الطلب فقط لتبقى البوابة خفيفة وفورية.',
     viewAllNovels: 'دخول مكتبة الروايات والشخصيات',
 
     appsPageTitle: 'متجر تطبيقات Moryjin الرسمي',
@@ -144,7 +144,7 @@ export const COPY = {
 
     featuredNovelsEyebrow: 'Wing Two · MoriVerse Archive',
     featuredNovelsTitle: 'Three Complete Bilingual Novels',
-    featuredNovelsDesc: 'Over 1.15 million words across 12 story arcs and 207 dual-language chapters—lazy-loaded chapter by chapter so navigation stays instant.',
+    featuredNovelsDesc: 'Over 1.12 million words across 12 story arcs and 196 dual-language chapters—lazy-loaded chapter by chapter so navigation stays instant.',
     viewAllNovels: 'Explore Novels & Codex',
 
     appsPageTitle: 'Official Moryjin App Store',

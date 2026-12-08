@@ -1,10 +1,12 @@
 {
-  "chapter_number": 32,
+  "number": 32,
   "title": "The Breathing Wall",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3603,
   "paragraphs": [
     "They returned to the house before the clouds had fully gathered.",
     "Ren carried the herb satchel and Shin the crate of provisions, between them a silence that bore no malice. Ever since the incident at the fountain and the emergence of the pale white markings, the city had left more questions bitter upon their tongues than answers they could carry away. Shin spoke no more of the man with the iron ring, nor did Ren recount the blue luminescence she had witnessed scouring through the townsfolk. Each knew the other carried a hidden weight, but knowledge alone no longer justified tearing it into the light.",
@@ -291,6 +293,5 @@
     "They stepped out upon the lane. Behind them the masonry held still, the waters running beneath in a course they had no name for, and the charcoal glyph suspended between a tally and oblivion.",
     "The house stood between sanctuary and foe—a ground demanding witnesses, boundaries, and a memory that refuses to hand itself over to whatever asks for it.",
     "And in the east, the erased city waited, unseen beyond the horizon."
-  ],
-  "word_count": 3603
+  ]
 }

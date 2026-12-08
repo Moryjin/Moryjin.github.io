@@ -1,10 +1,12 @@
 {
-  "chapter_number": 38,
+  "number": 38,
   "title": "Supper with Salem",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 7119,
   "paragraphs": [
     "Before gray dawn broke over the eastern ridge, Shin bound frayed linen over his knuckles and slipped into the cold yard, trying to outrun the voice behind his ribs.",
     "He would wake in the narrow chamber of the inn, stare up at the dark rafters, and slip out before Ren’s breathing shifted. Carrying neither bread nor water-skin, he took only his wooden practice knife and the strip of frayed linen he used to wrap his knuckles, running flat-out toward the northern yard.",
@@ -350,6 +352,5 @@
     "No one disputed the point. Together they passed beneath the arch and entered the city—not as an order bearing a finished answer, but as companions each carrying a defined lack and an honest witness to measure it.",
     "Across the top of the white page, Gohan inscribed every one of their names in full; he set down neither grand titles nor the suspicions of strangers, recording only who had appeared at the gate, what burden each shouldered, who had consented to the compact, and the right of every soul among them to call a halt.",
     "Gohan shut the ledger and slid it into his leather satchel, while Cain hitched his sword-belt and led them a pace forward into the cool shadow of the city gate."
-  ],
-  "word_count": 7119
+  ]
 }

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 42,
+  "number": 42,
   "title": "The Garden of Blood",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 4159,
   "paragraphs": [
     "All through their first day back by the river, Shin circled the question of the black stone without once speaking it aloud.",
     "He asked after the rations, then about the cordage, then why Nader had left three crates dumped by the entrance rather than stowing them in their place. Ren knew he was skirting the real query, just as she knew the question waited inside him like water banked behind a cracked weir.",
@@ -310,6 +312,5 @@
     "At dawn they stepped toward the town the rolls called a garden—going to see how living folk had been shrunk to a census line, and how survivors might endure without becoming another blade of erasure.",
     "Along the lip of the rock parapet, their brass survey-wire groaned and bowed eastward in windless air; the crimson creep behind the palisade was no longer creeping at dawn's pace.",
     "Behind the red palisade, the Garden of Blood went on with its work: stone channels dripping on the mark, crimson roots creeping inch by inch across raked soil, and crystal obelisks winking alive one after another along the silent ridge."
-  ],
-  "word_count": 4159
+  ]
 }

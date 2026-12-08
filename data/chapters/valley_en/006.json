@@ -1,10 +1,12 @@
 {
-  "chapter_number": 6,
+  "number": 6,
   "title": "Knocks from Within",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "The safest cottage on the lowland flats is built by the man who bolts the front latch twice and keeps an oiled climbing rope coiled beneath the pantry sill.",
   "epigraph_source": "— Chalk Rule Inside a Carpenter’s Shed —",
+  "word_count": 2649,
   "paragraphs": [
     "Rain tapping across the slanted roof-boards woke them before daybreak, unbroken by a single bronze bell. Rising quietly without waking Ren, the boy latched the four-notch amber weight inside the iron box, wedged a flat flagstone over the cellar trapdoor, and set an earthenware bowl under the ceiling leak and wedged a spare pine plank and wet rag into the broken casement to keep the freezing draft off their dry firewood.",
     "When Ren opened her eyes, cedar kindling was already crackling in the grate. Rubbing her lids, she asked: “When did you get up?”",
@@ -78,6 +80,5 @@
     "They bailed seeping water with the iron bucket until grey dawn, baked salt-flatbread straight on the hot hearthstone, and knotted a strip of red cloth around the weeping stone in the rear masonry while Shin locked the dark-veined gray pebble—now showing three strokes, a circle, and a fourth scratch—away in the coffer.",
     "In the morning the boy took the small axe to chop kindling; his first swing glanced wide and the halved log nearly dropped onto his bandaged toes before he jumped aside, so Ren took the haft and showed him how to widen his stance and square his shoulder until his next stroke split the timber clean in one blow.",
     "Yet before either of them could close their eyes in the pale morning light, the floorboard beside the hearth bowed upward with a sharp crack—and from behind the ebony door at the top of the stairs came three slow, metallic knocks... striking from the inside out."
-  ],
-  "word_count": 2620
+  ]
 }

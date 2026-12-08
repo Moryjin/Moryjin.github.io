@@ -229,9 +229,12 @@ async function bootstrap() {
     }
   }
 
-  // Register offline PWA Service Worker cleanly
+  // Register offline PWA Service Worker cleanly (bypass HTTP cache on sw.js update checks)
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+    navigator.serviceWorker
+      .register('./sw.js', { updateViaCache: 'none' })
+      .then((reg) => reg.update().catch(() => {}))
+      .catch(() => {});
   }
 }
 

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 2,
+  "number": 2,
   "title": "The Mark on the Pine",
-  "arc_number": "Arc I",
-  "arc_title": "Remnants of Hope",
+  "arc": 1,
+  "arc_name": "Remnants of Hope",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 2818,
   "paragraphs": [
     "Shin and Ren put only as much distance between themselves and the cave as was necessary for its sunken stone maw to vanish behind the massive pine boles and tangles of briar.",
     "They remained captives inside the sodden chill of the forest; the foul stench of black ichor clung to Ren’s breath, and the crash of the boulder sealing the cave mouth reverberated like a smothered quake along Shin’s ribs. This barren wilderness granted no respite to the hunted; the pale gray light seeping beneath the evergreen crowns carried a cold warning that the forest had opened its eyes.",
@@ -105,6 +107,5 @@
     "Harun stopped beside the trapdoor before lowering the board. “If you hear chains dragging or ash staves rapping the cobbles, lie flat and stay clear of the cracks. Dark windows and quiet breath are all that keep a search patrol from putting a torch to the thatch.”",
     "The lid banged closed, plunging the rafters into utter darkness.",
     "Even in that stifling quiet, sleep refused Ren; beyond the narrow window chink, she watched three pale lantern-points descending the distant forest pass in the rain toward the outer eastern stockade, while a faint metallic tremor ran along the floorboards—promising their arrival by first light."
-  ],
-  "word_count": 2818
+  ]
 }

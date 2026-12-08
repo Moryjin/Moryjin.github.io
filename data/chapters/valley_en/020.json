@@ -1,10 +1,12 @@
 {
-  "chapter_number": 20,
+  "number": 20,
   "title": "The Shaking Black Door",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3675,
   "paragraphs": [
     "After Lloyd and Gohan had gone home from their evening watch, they locked the straying iron splinter back inside the clasp-box until it stilled, yet the knocking rose from within Shin’s chest once more.",
     "It brought no sharp agony at first. It was more like an alien pulse beating from a depth no mortal heart could reach. He pressed his palm flat against his ribs, then turned his gaze upon Ren.",
@@ -212,6 +214,5 @@
     "The lad sat against that shutter, resting his palm over the phantom pulse in his breast. The knocking had not dissolved, yet it had forfeited the sole authority to direct their feet.",
     "“We will finish clearing the runnel come daybreak,” Ren said, pinching out the lamp and letting the ember-glow reflect in her golden eyes.",
     "The boy nodded and leaned his head against the patched timber wall under a starless sky, his left fingers resting over the white cave stone at his belt as it drank the last sting of cold pressure from his wrist; outside, the river ice settled with a low groan under a biting late-season freeze tightening the tail of the long winter that had tested every nail they had driven into this house."
-  ],
-  "word_count": 3675
+  ]
 }

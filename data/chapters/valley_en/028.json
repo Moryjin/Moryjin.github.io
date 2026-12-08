@@ -1,10 +1,12 @@
 {
-  "chapter_number": 28,
+  "number": 28,
   "title": "Half a Pail at the Door",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 4692,
   "paragraphs": [
     "On the morning following the emergence of the inscription upon the black door, Ren would not suffer Shin to venture down to the river alone.",
     "She told him not that the shade was the reason, nor that its whisper had lodged fast in her skull ever since the faceless thing had uttered it. She claimed only that the waters were given to abrupt swells, that hauling the hemp line required two pairs of hands, and that the trail was slick with the residue of old rain.",
@@ -329,6 +331,5 @@
     "She studied him. Shin stood no stronger, and Ren remained blind to what her threads meant; even so, they had learned a rule as plain as setting a snare or pointing a wall—that knowing something gives no license to touch it, and holding still can save the rest of the work.",
     "The black door remained shut.",
     "Seeping water gathered along the threshold in a narrow ribbon mirroring only the ash-gray dusk; Shin did not wipe it with his bare hand, stepping cleanly past it instead with his rope and ledger slung for the market road, restraint now the first rule he carried out the door."
-  ],
-  "word_count": 4692
+  ]
 }

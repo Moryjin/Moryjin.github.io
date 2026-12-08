@@ -1,10 +1,12 @@
 {
-  "chapter_number": 24,
+  "number": 24,
   "title": "The Price of Potatoes",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 2984,
   "paragraphs": [
     "Shin loathed having folk ask him for his name.",
     "Some days that word acted like a door. One careless inflection from a stranger could stir the weight inside his chest, send a shadow darting past his eye, or make the air thick in his lungs. Market vendors knew none of that; to them a title was small coin for starting talk, like asking the price of bread or the turn to the stalls.",
@@ -241,6 +243,5 @@
     "The market lad laughed, hoisting the grain sack upon his shoulder to carry it to the vault. Her brother remained in the yard, beginning his first drill of retreat without waiting for Ren to rush to his salvation. Ren sat near the five stones, allowing the water to swirl slowly before checking its flow before it could seep into her flesh.",
     "Yard dust clung to the boy’s ankles as he stepped back a pace and held his footing without glancing once toward his sister.",
     "Beside the five stones, Ren drew her palm clear before the water touched her wrist while Nader’s voice rose down the lane haggling over a sack of potatoes; across the dry gravel, the boy held his stance step by step, grasping at last that steadiness begins in the feet long before the hands."
-  ],
-  "word_count": 2984
+  ]
 }

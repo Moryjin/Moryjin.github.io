@@ -1,10 +1,12 @@
 {
-  "chapter_number": 45,
+  "number": 45,
   "title": "The Second Antithesis",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3172,
   "paragraphs": [
     "That night the Antithesis revealed itself with the face of timber walls rather than a lurking beast.",
     "It was a spatial trap from which a soul could not flee, even if one stepped beyond the threshold of the chamber. Following the fall of the Black Stone, the river dwelling had altered. The timber partitions no longer heaved in plain view, nor did the doorway materialize in erratic positions, yet every single room now gave entrance into a matching replica of its layout. The kitchen doorway swung open onto the exact same pantry; the casement window displayed the twin casement viewed from the opposite side; and the hearth burned with matching flames in both chambers.",
@@ -150,6 +152,5 @@
     "“And if it closes of itself,” he added, “we take no comfort in its barred face.”",
     "Gohan inscribed both maxims into the Ledger of Testimony. They were no decrees concerning the Antithesis, but rules forged for their own fellowship: that which they did not freely choose owned no right to choose them. Salem bore the second duplicate of the survey, Jaber slung the rope over his broad shoulder, and her brother walked abreast of Ren, neither leading nor trailing her stride. The river house fell behind, holding within its walls a room that might be an ordinary kitchen or an uncanny reflection biding its hour, yet they had left a witness there, not an irrevocable mark.",
     "Once they stepped clear, the swordsman snapped the outer iron padlock home with one flat slap of his palm; behind them, the mirrored room fell quiet, leaving only the steady rush of the river beneath the bolted shutters."
-  ],
-  "word_count": 3172
+  ]
 }

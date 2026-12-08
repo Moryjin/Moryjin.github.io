@@ -1,10 +1,12 @@
 {
-  "chapter_number": 7,
+  "number": 7,
   "title": "The Ring by the Fence",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 2998,
   "paragraphs": [
     "Neither unbarred that dark stair partition that morning; they wedged the bowed plank tighter, and weeks passed before the boy ceased counting the sounds that rose from the river.",
     "In the beginning, he had jerked his chin up at every faint stir within the current. Later, he contented himself with peering through the casement, and before long he began to distinguish the natural murmur of the tide from the heavier drift of things that had no business dwelling within the water. This brought no newfound peace of mind; it was a rigorous discipline of the flesh, a way of training his body not to grant every stray noise the authority to terrify him.",
@@ -92,6 +94,5 @@
     "He shrugged, turning his face toward the hearth. “Just so I remember hitting harder doesn’t fix things,” he mumbled quickly. “Leave it where I put it.”",
     "Ren stared down at the crooked steel strip resting upon cedar wood, remembering how fiercely he had struck it with all his small might and how little brute force had availed him, and she said nothing more.",
     "Turning to close the drainage ditch at dusk, Shin spotted deep hobnailed boot-prints in the soft mud pausing right against their yard wall—and resting atop the fence stone lay a small bronze ring still warm from the fingers that had left it minutes ago."
-  ],
-  "word_count": 2998
+  ]
 }

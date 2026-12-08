@@ -1,10 +1,12 @@
 {
-  "chapter_number": 4,
+  "number": 4,
   "title": "The Broken Bridge",
-  "arc_number": "Arc I",
-  "arc_title": "Remnants of Hope",
+  "arc": 1,
+  "arc_name": "Remnants of Hope",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 2423,
   "paragraphs": [
     "The roar of the churning river grew louder with every step they picked across the slick boulders of the gorge, until the willow thickets fell away before a yawning chasm boiling with white foam.",
     "A quarter-mile before they reached the bridge gorge, they had to wade down a freezing side-runnel feeding the canyon; the current hit the boy's knees and rolled slick gravel and brackish grey silt under his soles until he nearly went down twice, while Ren breathed through clenched teeth every time a low willow bough brushed her bandaged left shoulder.",
@@ -83,6 +85,5 @@
     "Along the southern slope, a loose stone clattered through the dry reeds, followed by the distinct clink of an iron ring brushing a scabbard.",
     "Ren pulled her brother into the sunken rock track behind the ruin. “Whether that caliper belongs to a runaway Surveyor or a patrol trap, we aren’t sitting inside these walls to find out. We follow the hidden peg-line straight to the white water before they close the net from both sides.”",
     "Once the tall reeds closed around them, Ren lowered her voice to a sharp edge: “He hasn't walked this ridge in two years, little brother... That wax hasn't cooled an hour. Someone is marching ahead of us along the Surveyors' trail toward the bank.”"
-  ],
-  "word_count": 2423
+  ]
 }

@@ -20,9 +20,9 @@ test('All 4 official apps have valid icons, banners, URLs, and 64-hex SHA-256 ha
   }
 });
 
-test('All 3 bilingual novels and all 414 chapter JSON files exist and are readable', () => {
+test('All 3 bilingual novels and all 392 chapter JSON files exist and are readable', () => {
   assert.equal(catalog.total_novels, 3);
-  assert.equal(catalog.total_chapters_bilingual, 414);
+  assert.equal(catalog.total_chapters_bilingual, 392);
   let checked = 0;
   for (const novel of catalog.novels) {
     assert.equal(existsSync(path.join(ROOT, novel.cover)), true, `Missing cover: ${novel.cover}`);
@@ -34,7 +34,13 @@ test('All 3 bilingual novels and all 414 chapter JSON files exist and are readab
       }
     }
   }
-  assert.equal(checked, 414);
+  assert.equal(checked, 392);
+  const valley = catalog.novels.find((n) => n.id === 'valley');
+  assert.equal(valley.total_chapters, 149);
+  const lastArc = valley.arcs[valley.arcs.length - 1];
+  const lastCh = lastArc.chapters[lastArc.chapters.length - 1];
+  assert.equal(lastCh.number, 149);
+  assert.equal(lastCh.title_ar, 'شهادة الدم الحر');
 });
 
 test('novels-store loads bilingual chapter lazily and preserves reading progress', async () => {

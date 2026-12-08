@@ -1,10 +1,12 @@
 {
-  "chapter_number": 15,
+  "number": 15,
   "title": "Confessions of the Hearth",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3226,
   "paragraphs": [
     "After Lloyd and Gohan had departed at first light, leaving the oak wedge still jammed tight over the coffer’s hasp, the next morning came and passed without either of them naming the bell. They left the chest latched in the middle of the flagstones beneath the two oak blocks, the cracked bronze abandoned in the square, and the men gone into the mist. Shin kindled the hearth early and crouched too close to the coals, rubbing his stiff palms while the damp billets popped.",
     "Ren tugged his sleeve as she passed with the empty iron kettle. “Move a hand’s breadth clear, Shin, or you’ll singe your cuffs before the water even warms.”",
@@ -97,6 +99,5 @@
     "“Then tonight’s enough.”",
     "He dropped off quickly. Ren lay listening to rain drum across the mended roof—heavy, untamed storm noise, free of bells or threats. As the embers faded she held off feeding them, waiting to see how deeply he slept. An hour later her brother stirred, rasping that the floor planks had gone freezing; she asked whether he wanted to lay the wood himself, and he nodded and rose.",
     "Shin stacked cleft oak onto glowing coals while Ren pegged the scout’s ash-filled sack straight onto the outer gate-post in plain sight before latching out the rain."
-  ],
-  "word_count": 3226
+  ]
 }

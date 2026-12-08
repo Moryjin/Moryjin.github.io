@@ -1,10 +1,12 @@
 {
-  "chapter_number": 26,
+  "number": 26,
   "title": "Five Bowls",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 4318,
   "paragraphs": [
     "Weeks earlier, on the morning they first stepped inside the city gates, they had expected to stay only a few nights, yet temporary stays still demand bread on the table every daybreak.",
     "On the first morning, Ren declared they would stay three days and no more: barter the last salted fish, find cheaper firewood, and learn whether anyone in town had heard of the garden that swallowed their home. Shin added that those days were plenty for good bread—or four if the loaves turned out bad.",
@@ -238,6 +240,5 @@
     "Above the gables, twilight bruised into a dull red unrelated to any hearth-fire; beneath the cobbles, a thin root-tip tapped the packed earth as though testing the thickness of their sill.",
     "As for the black slab, it stayed rooted beside the dwelling, beyond the masonry wall, waiting.",
     "Ren laid the iron spike across the windowsill and hooked the shutter fast, while beyond the yard wall the black door stood sealed without latch or crevice, drinking the last thread of dusk as though it had known its place in the stonework before the house was ever raised."
-  ],
-  "word_count": 4318
+  ]
 }

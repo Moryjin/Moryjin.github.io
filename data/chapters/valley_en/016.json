@@ -1,10 +1,12 @@
 {
-  "chapter_number": 16,
+  "number": 16,
   "title": "Five Above the Clouds",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "Whoever counts roofs from a balcony slung high above cloud-line learns the number of tiles, never which threshold rots underneath.",
   "epigraph_source": "— Dry Margin Note in Gohan’s Loose Draft —",
+  "word_count": 3301,
   "paragraphs": [
     "The next morning Ren could not recall when she had finally fallen asleep. She woke beside the hearth with her spine aching from slumping onto the plaster; Shin had draped a rough woolen blanket across her shoulders and wedged a small pillow under her head—not quite comfortable, though he had tried. He sat by the window, scoring letters into a pine scrap with Lloyd’s iron nail: Ren.",
     "She read her name in the pale grain and asked, her throat hoarse from sitting up, “Why are you carving my name on scrap wood, Shin?”",
@@ -100,6 +102,5 @@
     "Neither went beside that latched stair on the landing; they left it shut behind its bolted beam. The boy laid two cedar sticks onto the coals and checked the iron crossbar once more, asking whether they were staying awake all night.",
     "“We take turns sleeping beside the grate and keep the embers alive till dawn.”",
     "Together they drew the thick wool curtain tight across the entry to trap warmth against early frost; once iron clicked home, sleet rattled across patched slate while sister and brother stacked cedar by the grate for watch turns till dawn."
-  ],
-  "word_count": 3281
+  ]
 }

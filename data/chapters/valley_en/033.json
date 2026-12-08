@@ -1,10 +1,12 @@
 {
-  "chapter_number": 33,
+  "number": 33,
   "title": "Fire in the Palms",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "Hearthfire feeds the household only while stone hems it in; once it licks past the curtains, it devours the very rafters it warmed.",
   "epigraph_source": "— Winter Counsel of the Coppersmiths —",
+  "word_count": 3002,
   "paragraphs": [
     "Shin hated fire drills from the very first spark.",
     "He craved something he could measure: a stouter blow, a longer sprint, fewer tumbles in the dust, or a clean tally of paces between himself and peril. Fire shifted each time he fancied he had grasped its nature. It crept closer when terror took him, curled away when he strove to seize it, and left upon his flesh a burn bearing no proportion to its size.",
@@ -151,6 +153,5 @@
     "That night, the fire was stoked only as much as necessity demanded. The flame crept not toward the mortar, nor did the sack shift upon the boards. The dwelling held quiet in a manner that signified no security, yet proved the peril had not yet dictated its total rhythm.",
     "Beyond the ramparts, ash cooled inside the crater while that thin scarlet thread remained taut toward the city gate, waiting for one misstep at daybreak.",
     "At daybreak Cain buckled the sling across his bruised shoulder, and the boy hoisted his pack clear of the cold sluice mouth before they struck out along the dirt track leading back to the city walls."
-  ],
-  "word_count": 2979
+  ]
 }

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 47,
+  "number": 47,
   "title": "The Rift Enfolds the World",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "A chart is never the ground itself; it is only an agreement between nervous travelers on what to call the gorge so they do not lose each other in the dark.",
   "epigraph_source": "— Note on the Reverse of a Retired Surveyor’s Slate —",
+  "word_count": 4455,
   "paragraphs": [
     "That Sky Seam coiled around the city, ringed the Valley, and girdled the whole curving edge of this earth.",
     "Months had now passed since they settled along the outskirts of the great capital—months during which the house beside the river had grown wide enough in spirit that it no longer held only the siblings, but gathered at its scarred timber table the voices of Nader, Cain, Mira, Lina, and Jaber alongside Gohan’s stacked ledgers. On that long evening, the seven Rift charts Gohan unrolled once more across the boards had to lay bare the older wound they had kept silent since arriving: the memory of their birthplace swallowed whole by the Garden when Shin was eight years old and Ren was twelve. Their elder required seven separate maps to explain its geometry, and a simple cup of water to prove that a straight line could travel outward only to return onto itself. He traced a circle across the tabletop, bisected it with a white chalk-quill, and rotated the parchment until the pale stroke girdled the circumference from end to end.",
@@ -217,6 +219,5 @@
     "“Someone ought to nail that sentence right over our front door,” Shin said.",
     "“And over the two of us as well,” Ren answered.",
     "They slowed their stride as a forward blood-red tree rose past the hill crest. Gohan capped his inkhorn after marking its bearing in the margin; Shin tightened his fingers on his canteen strap while Ren studied the red bark across the ridge, both remembering how an entire town had once stood behind a boundary just like this one."
-  ],
-  "word_count": 4424
+  ]
 }

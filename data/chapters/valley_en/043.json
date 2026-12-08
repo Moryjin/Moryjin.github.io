@@ -1,10 +1,12 @@
 {
-  "chapter_number": 43,
+  "number": 43,
   "title": "Trials Beneath the Rift",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "A short arm never reaches spring water without hemp; and cheap twisted hemp always snaps the instant the bucket fills.",
   "epigraph_source": "— Well-Digger’s Proverb —",
+  "word_count": 3525,
   "paragraphs": [
     "At daybreak Ren knotted the water-skins and they marched toward the Rift’s rim over dew-stiff gravel, taking the shorter track toward the old ruins.",
     "They went since the path leading thither was shorter than the road to the Old City, and Mira had insisted that certain questions could never be heard from afar. She bore a long coil of hempen rope, smooth white river-stones, and earthen water-pitchers, while Gohan carried a survey-chart he had drafted using three distinct pens. Jaber led the file through the dry aqueducts and stone sluices, and Salem brought up the rear, his eyes fixed upon the green blazes weathered into the masonry.",
@@ -182,6 +184,5 @@
     "Salem was the first to cross the threshold, yet he went only three paces before turning back to view their mark in the wood. He remarked that a path lacking a witness belonged solely to the man who walked it. Cain followed him into the sun, then Mira, then Nader and Gohan. Shin and Ren stepped out last, pulling the door to without throwing the deadbolt. A return remained possible, yet it was no longer guaranteed; they would have to choose it consciously, precisely as they had chosen their departure.",
     "A few rods down the causeway, they caught the subterranean rushing of water beneath the paving, yet this time none of them halted. They had to press on to the point where sound could translate into evidence, rather than linger as an ambiguous trace.",
     "As the last camp lantern died at dawn, Jaber lashed the hemp onto the cart and Shin wrapped dry cloth around his wrist before they dropped down into the canal bed."
-  ],
-  "word_count": 3505
+  ]
 }

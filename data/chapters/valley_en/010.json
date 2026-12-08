@@ -1,10 +1,12 @@
 {
-  "chapter_number": 10,
+  "number": 10,
   "title": "The Five Ancient Suns",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3442,
   "paragraphs": [
     "Once Ren had scrubbed the soot-brand of last night's blue smoke off the kitchen sill with wet ash, she held the white folio close enough to the glowing coals to singe her knuckles, yet the thick parchment stayed starkly unmarked, the single black rule down its center untouched by heat. At that same instant Gohan’s small stitched field-notebook folded itself shut and slid across the planks until it halted beside the sill.",
     "The boy said, “I refuse to go down there.”",
@@ -118,6 +120,5 @@
     "Her brother followed her out, and the heavy oak front door latched shut behind them, leaving that ebon panel sealed upstairs.",
     "Ren swallowed her fear that her shadow might fray onto the gravel and hoisted the pack. “Move before the light turns.” Shin fell in without asking and shouldered half the load.",
     "Behind them, inside the empty parlor, the white registry sheet lay untouched atop cold ash—blank from margin to margin, cheated of both name and witness."
-  ],
-  "word_count": 3442
+  ]
 }

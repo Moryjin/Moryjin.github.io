@@ -1,10 +1,12 @@
 {
-  "chapter_number": 29,
+  "number": 29,
   "title": "Ointment and White Lines",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 4863,
   "paragraphs": [
     "The incident began with a single carrot.",
     "Shin was walking beside Nader through the press of the grain market, bearing a wicker basket too small to be truly heavy, though he carried it after the exact manner Cain had drilled into his bones: his shoulder dropped low, one boot never crossing before the other, his gaze fixed upon the open distance rather than the weight in his hands. The older boy had promised him a root if he reached the far end of the lane without spilling a single grain.",
@@ -242,6 +244,5 @@
     "“And what of the light?”",
     "Ren looked down at the linen wrapped around her wrist. “We do not walk toward that glare. We walk toward what it left behind in the people.”",
     "Ren tightened the linen strip and banked the last coals under ash, while Shin cast a final glance at the wooden knife propped beside the doorpost; outside the market clamor had faded, yet the townsfolk’s whispers over the fountain incident were already threading through every lane."
-  ],
-  "word_count": 4863
+  ]
 }

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 22,
+  "number": 22,
   "title": "The House That Stood",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "A threshold bolted clean before departure remains witness to its keepers’ return, however long the road turns.",
   "epigraph_source": "— Proverb of the Crossing Wardens —",
+  "word_count": 2707,
   "paragraphs": [
     "The closing winter months passed in hard mending under snow: Lloyd set fresh casements, Shin rebuilt drystone fencework, Maryam tended Ren’s stiff arm, and Najib brought news from the market lockup where the captive commander waited under guard for capital escort.",
     "Before the townsfolk set off for home at dusk, Ren gestured toward the center of the floor, where the river-etched wooden box still lay guarded under its three scraps of steel—kept well apart from the latched iron strongbox holding the key.",
@@ -155,6 +157,5 @@
     "“I will set it down in the notebook.”",
     "They pulled the oak shutters flush and turned both spare lock-keys tight from outside the patched door, leaving the silent house fast behind them.",
     "Shouldering packed satchels with duplicate keys tucked safe inside, brother and sister struck south toward the capital’s outer gate—until at the Third Arch fork a gaunt youth with premature gray at his temples stepped across their path, a smith’s knife, taut hemp cord, and a broken-tipped Sector Seven brass caliper arm slashed with the breakaway surveyor’s diagonal mark hanging from his belt; catching the boy by his pack-strap, he rasped: “Don’t cross the eastern gate carrying those keys... the Surveyors are waiting at the Scale, and keep your father’s four-notch amber weight hidden until you are past their rods.”"
-  ],
-  "word_count": 2690
+  ]
 }

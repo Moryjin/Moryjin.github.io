@@ -1,10 +1,12 @@
 {
-  "chapter_number": 8,
+  "number": 8,
   "title": "The Bell-Bearers",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 4298,
   "paragraphs": [
     "The boy reached the house as dusk settled.",
     "He stepped out of the mist without coming up the road or leaving bootprints in the bankside mire, standing at the wall corner between the lone cypress and the masonry he had mended that morning, steps from the small bronze ring left warming on the coping. A weathered gray cloak hung off his shoulders; a small bronze bell rode at his hip, and a thick leather ledger sat clamped under his arm. The bell hung dead still, yet Ren felt its chill press like iron straight into the scar on her wrist.",
@@ -139,6 +141,5 @@
     "The boy cupped his hands from his blanket, stifling a tired grin. “We didn’t! Only that you ate our stale bread and left the spoons!”",
     "A startled silence hung in the damp air before the scribe’s dry answer drifted across the stones: “That is considerably worse.” “Only because it’s true,” Ren called softly from the sill.",
     "No second answer came from the fog, yet when Ren peered out the shutter chink, the bank beyond the wall was no longer undisturbed: their white warning-thread had been sliced clean through, and driven into the mud in its place stood an iron survey peg stamped with the number of their house."
-  ],
-  "word_count": 4298
+  ]
 }

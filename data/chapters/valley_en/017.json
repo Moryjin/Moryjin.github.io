@@ -1,10 +1,12 @@
 {
-  "chapter_number": 17,
+  "number": 17,
   "title": "The Cord Between Wrists",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3421,
   "paragraphs": [
     "Winter crept in without warning right once they drew wool across the freezing threshold and spiked a second bar across the cellar trapdoor. Frost left the bucket water biting cold, pared the woodpile by stealth, and trimmed daylight thinner every week. Through the first week Ren tacked an extra layer of coarse sacking over the windows; by the second, her brother was trudging home from the river with his hands mottled blue, slapping his catch onto the table before he even unlaced his sodden boots.",
     "Ren stepped into his path at the doorway and caught the iron pail’s bail. “You aren’t heading to the river today, Shin. There’s enough barley in the sack for five days if we cut the portions.”",
@@ -96,6 +98,5 @@
     "At dawn Shin stood steadily without the room spinning. He did not head for the river; he simply laid one oak billet onto the coals and climbed under his blanket again, still a little spent.",
     "Ren smiled quietly. “That’s progress—you didn’t bolt from bed; you chose to stay in it until your strength returns.”",
     "He nodded and tugged the quilt up around his shoulders. At that exact moment, the fifth knock rose from under the floorboards—closer and heavier than the faint tap in the night—and when Ren pressed her palm onto the cold grain sack, the pine plank beneath it sank a finger’s breadth, as though the southern foundation beam had just snapped over an open hollow."
-  ],
-  "word_count": 3421
+  ]
 }

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 49,
+  "number": 49,
   "title": "Behind the Hall of Records",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3532,
   "paragraphs": [
     "In the week that followed the incident behind the guardhouse, Ren did not return to the packed-earth yard to practice elemental craft. Instead, she claimed a narrow, neglected garden tucked past the Hall of Records, where no timber drop-off yawned and no hemp guide-rope hung waiting to shudder above the heads of the watchmen’s sons. There the plum trees grew stunted and low, the loam stayed damp under the shade of the eaves, and the eastern masonry wall screened half the ward from view without muting its daily clamor.",
     "She was twelve years old, yet she had begun to shoulder each morning as though it weighed twice her age. She rose before her mother stirred, stood in the doorway to make certain Shin was breathing steadily beneath his blanket, and reminded herself of her father’s admonition that constant surveillance is not the same thing as shelter. Only then did she slip out to the garden past the archives, set smooth pebbles upon the damp soil, and drill her hands in the rudimentary sensing of the elemental paths—barely nudging loam, basin-water, breeze, coal, and a hair-thin gleam for a few heartbeats. Before the First City fell, those crude beginnings were all she had learned; when disaster struck and they fled into the forest, only Air instinctually answered her in their panic, while the poisoned wound in her left shoulder later locked the remaining paths shut until long after her recovery. Now, long afterward, as Ren sank deeper into that childhood memory of her parents, the quiet voices of Mira, Nader, and Gohan around the table recalled her lost teachers along those vanished lanes, as though two ages occupied a single room.",
@@ -153,6 +155,5 @@
     "“Then it is duly entered in the ledger.”",
     "Shin looked at her and smiled despite himself. Sight had not yet ripened into wisdom, nor had her rudimentary sensing of those currents become mastery—months before the old town’s collapse would leave only instinctual Air answering her in the wild, long before the poisoned shoulder wound sealed the other four paths shut. Yet between brother and sister something sturdier than reassurance had taken root: asking before reaching out a hand, and enduring the absence of an answer.",
     "Beyond the ramparts the Eternal Rift curved around the globe, older than the First City and indifferent to its fate; indoors, their mother called them to wash the garden loam from their hands while their father's damp surveyor coat hung heavy beside the latch, smelling of iron sluices and east-wall rain."
-  ],
-  "word_count": 3532
+  ]
 }

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 30,
+  "number": 30,
   "title": "A Crownless Prince",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 4648,
   "paragraphs": [
     "The stranger was already waiting for Shin in the practice yard before Mira arrived, standing as though he required no appointment to claim whatever ground pleased him.",
     "He stood beside the scarred timber post with his arms folded across his chest, his garments far too immaculate for a courtyard where novices spent their mornings learning how to hit the dirt. His jet-black hair swept upward in jagged, severe points, and his brow bore a settled wrath requiring no earthly provocation. When the boy crossed the threshold, the man measured him from crown to boot-sole before letting his dark eyes linger on the wooden training knife slung at the boy’s hip.",
@@ -261,6 +263,5 @@
     "The high glare no longer tugged at Shin's ribs; instead, its skewed shadow crept across the inn gable and halted beside the sign-post—as though something behind the masonry were counting the weight of their boots.",
     "The black door remained sealed.",
     "Beyond the bolted shutter, the pale glare drew back from the alley basalt and surrendered the inn’s eaves to ordinary night; indoors the platter sat centered on the table between them, quiet witness that endurance was no longer a fight either had to wage alone."
-  ],
-  "word_count": 4648
+  ]
 }

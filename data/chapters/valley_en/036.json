@@ -1,10 +1,12 @@
 {
-  "chapter_number": 36,
+  "number": 36,
   "title": "Mira's Seed",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3700,
   "paragraphs": [
     "Following the manifestation of the Floating Palace, the price of grain climbed steeply.",
     "The harvests held full, the river ran steady, and dray carts still creaked into market at dawn; what changed was the hunger of men’s reckoning. Each buyer demanded an extra peck of meal, another crock of water, and salt for a month he feared might come—hoarding grain against the terror of forgetting where he had stowed it.",
@@ -183,6 +185,5 @@
     "The boy gave a nod. Then he stepped out to the sprout and poured the allotted measure of water upon its soil. He never bade it quicken, nor did he hover his palm above its leaves. He lingered a moment studying its pale stalk, then turned back within.",
     "That night Ren pinched out the lamp early; the tied grain-sack sat by the hearth, and the blue curtain stirred against the cool draft.",
     "Shin slept with his oil-stained hand resting loose atop the blanket, while the scrubbed cauldron sat overturned on the timber shelf until morning."
-  ],
-  "word_count": 3700
+  ]
 }

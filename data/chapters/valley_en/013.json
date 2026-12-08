@@ -1,10 +1,12 @@
 {
-  "chapter_number": 13,
+  "number": 13,
   "title": "A Letter on Wet Wood",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3057,
   "paragraphs": [
     "The three riverbank figures withdrew into the dawn mist without crossing, yet the boy began forgetting small things. First he misplaced the mallet, a moment later he forgot he had been hunting for it at all, and the name of the green riverbank herb he had plucked himself slipped clean away. One evening he stood staring at the bent iron latch-bar on the kitchen shelf before turning to Ren with a puzzled scowl. “Why are we still keeping a broken scrap of metal in here?”",
     "Ren paused with her hands in the washbasin. “Because you put it there the day we patched the fence, to prove a crooked piece still holds.” Shin’s eyes went wide with sudden alarm, and he scrambled to cover it: “Me? No way. That sounds made up by you; when did I ever say that?”",
@@ -61,6 +63,5 @@
     "Heavy silence hung past the stones before boots crunched away down the wet gravel. Ren hissed at him that men with ledgers never turn back just because a boy yells through a shutter, and he forced the wooden bolt home: “Maybe not, yet now she’ll have to remember I answered.”",
     "At sunrise they scraped the remaining tallow bell away, leaving a faint grease stain proving how far the town’s arm stretched. Her brother kept the carved wood close: with bone needle and coarse cloth he stitched an inner pocket over his ribs, then dragged his pallet beneath the kitchen window far off that stairwell, while Ren shut the ledger and set it on the trestle between them.",
     "At daybreak, Ren unbarred the door and froze beneath the eaves: their drying herb-bundle lay sliced neatly into mud by a hunter’s knife, beside a single deep hobnailed heel-print pressed flush under the kitchen casement."
-  ],
-  "word_count": 3057
+  ]
 }

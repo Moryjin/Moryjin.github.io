@@ -1,10 +1,12 @@
 {
-  "chapter_number": 48,
+  "number": 48,
   "title": "The Copper Market Window",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3549,
   "paragraphs": [
     "Shin was eight years old in the days when their house still possessed a casement overlooking the coppersmiths’ bazaar, and Ren was twelve—sharing the silver-blue hue of his hair and the bright gold of his irises, old enough to know when to tell him a needful lie, yet still too young to recognize when she was lying to herself.",
     "On that morning the First City held little worthy of dread, which was precisely why dread chose that hour to take root.",
@@ -192,6 +194,5 @@
     "“Seeing that I still lack words to explain the truth.”",
     "He pondered for a moment, his gaze fixed on the timber lip rather than her face. “Then do not explain it tonight.”",
     "The scent of warm hearth-bread still clung to the rafters as their father turned the mended brass lock with a dry creak; beyond the eastern shutter, the white line of the Rift held steady over the First City's roofs while Shin pressed his heels to the cool floorboards and counted three quiet breaths before sleep took him."
-  ],
-  "word_count": 3549
+  ]
 }

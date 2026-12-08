@@ -1,10 +1,12 @@
 {
-  "chapter_number": 35,
+  "number": 35,
   "title": "The Floating Palace",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3816,
   "paragraphs": [
     "Before noon had even struck, the light above the city roofs turned a strange, bruised hue.",
     "It turned honeyed gold at midday and bruised blue at dusk, then shifted before fading into a hue Ren had no name for. The colors altered like the temper of a distant watcher leaning close for a breath and drawing back before anyone could question him.",
@@ -156,6 +158,5 @@
     "“Why are you staring at me?” Shin asked, turning his back on the glow across the water; Ren replied that she wanted to see what he had chosen, not what the rings aloft were flashing.",
     "He thought for half a second, rubbed his stomach, and answered with mock gravity: “I chose supper—and you’re just as hungry as I am, admit it.” A dry smile softened Ren’s mouth as she called that the most sensible answer she’d heard all day.",
     "They stepped inside and barred the shutter behind them; out at the market's ragged edge, the market seam widened another inch in the dark, and the taut flax cord above the granite slab twanged once as though an unseen hand had just tested its tension before dawn."
-  ],
-  "word_count": 3816
+  ]
 }

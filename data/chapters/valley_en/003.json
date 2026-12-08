@@ -1,10 +1,12 @@
 {
-  "chapter_number": 3,
+  "number": 3,
   "title": "Three Bells Village",
-  "arc_number": "Arc I",
-  "arc_title": "Remnants of Hope",
+  "arc": 1,
+  "arc_name": "Remnants of Hope",
+  "novel": "valley",
   "epigraph": "Whoever breaks his last crust cleanly in two before asking how it tastes already owns a roof, though he sleep beneath bare pine.",
   "epigraph_source": "— Saying of the Back-Road Bakers —",
+  "word_count": 2191,
   "paragraphs": [
     "Ren awoke before the first gray needles of dawn brushed the jagged stone crests encircling the village.",
     "A dry iron scrape woke her—the same chill tremor that had crossed the floorboards when she spotted distant lanterns descending the pass—even with her shoulder pulsing like a live coal under its linen wrap. A muffled chime followed through the attic boards, as the gatehouse chains grated overhead in the cold gloom.",
@@ -69,6 +71,5 @@
     "Her brother took her sound hand, his grip steadying with a newfound resolve shining in his bright eyes: “I am ready... I'll match every stride.”",
     "“Then tread lightly and stay in the shallows, so the dogs cannot catch the scent of my blood.”",
     "They bolted through icy river-spray beneath drooping willows, and when Shin glanced back past the mill-bend, the torches hadn't fallen behind—echo hounds were already scrambling down the gorge scree, leaving them no hope save reaching the old stone bridge ahead of the pack."
-  ],
-  "word_count": 2168
+  ]
 }

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 14,
+  "number": 14,
   "title": "The Town Beneath the Bell",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 2938,
   "paragraphs": [
     "The town woke to a bell no one heard. No note sounded, yet shutters slammed closed along the lanes at once, carts froze in the cobbles, dogs went mute, and folk hunched against stone walls as though an order had passed through bone before reaching their ears. Having pried Lloyd’s tampered spike free from the outer sill and buried it beneath the kitchen flags, Shin bent over the carpenter’s vise wedging an ash haft into a felling-axe head, set on proving he could dress an iron eye himself since splitting from Ren at the apothecary an hour earlier.",
     "“Drop the mallet,” Lloyd snapped, hauling the blade out of the vise. Sawdust coating his fingers, Shin protested he had not driven the wedge home yet; slamming his chest shut and sliding the long iron pin into his belt, the joiner jerked his chin at the barred windows outside: “Won’t be a hand left on you if you stay hammering here, boy.”",
@@ -59,6 +61,5 @@
     "Upstairs the black panel stayed ajar an inch, as though waiting to see which stepped out first. Before turning in, Gohan slipped out a ledger leaf and recorded three townsfolk who had collapsed in the square and limped home, explaining to Ren that tomorrow they would talk themselves into thinking nothing occurred, and forced forgetting was no mercy.",
     "Ren tucked the leaf inside their ledger away from the chest, threw the shutter latch shut with a dry clack, and stacked two heavy oak blocks square atop the lid: “It stays bolted out on the open floor, and nobody lays a finger on it till we know how to empty it.”",
     "Past midnight a knife-thin draft slid under the sill, and the bound coffer in the middle of the chamber shifted once against its cedar frame as a draft slipped beneath the sill; as its metal hasp strained against the two oak blocks stacked over the lid; the boy’s eyes snapped open in the dark, and he jammed the wooden wedge tighter over the latch while the white cave stone at his belt drank the cold tremor until the iron settled shut once more."
-  ],
-  "word_count": 2938
+  ]
 }

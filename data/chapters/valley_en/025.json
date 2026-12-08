@@ -1,10 +1,12 @@
 {
-  "chapter_number": 25,
+  "number": 25,
   "title": "The School of the Wooden Knife",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 4403,
   "paragraphs": [
     "A fortnight after their arrival in the great city, Ren began to notice that Shin was rising before her, splashing his face with well-water and smoothing his silvery-blue locks before his golden eyes could meet her own.",
     "It was no sudden onset of maturity, nor an overt hunger to prove he had put away childhood. He would open his eyes at the first rumble of a cart in the lane, then remain outstretched upon his pallet, watching the rafters until her breathing settled into quiet rhythm. Only then would he pull on his tunic, lace his boots, and slip past the latch before she stirred.",
@@ -240,6 +242,5 @@
     "With dawn, the boy would return to the school of the wooden knife while Ren waited in Lina’s shop; she had at last agreed to let him own a mistake before she snatched it away from him.",
     "And somewhere beneath those streets, a faceless remnant still remembered the cadence of their voices.",
     "Ren pinched out the tallow wick upon the table, and Shin uncurled his bruised fingers from the notched wooden hilt; in the settling dark, their brief stopover had turned into the threshold of a city folding them into its mornings before they had asked to stay."
-  ],
-  "word_count": 4403
+  ]
 }

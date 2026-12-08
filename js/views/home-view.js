@@ -77,7 +77,7 @@ export function renderHomeView(container, ctx) {
             <a class="chapter-link" href="#/read/valley/1/${esc(lang)}">
               <span>
                 <strong>${esc(isEn ? 'Start The Valley of Eternal Light' : 'ابدأ قراءة وادي الضوء الأزلي')}</strong><br>
-                <small style="color:var(--ink-secondary)">${esc(t(lang, 'chapterLabel'))} 1 · ${esc(isEn ? '160 Bilingual Chapters' : '160 فصلاً ثنائي اللغة')}</small>
+                <small style="color:var(--ink-secondary)">${esc(t(lang, 'chapterLabel'))} 1 · ${(catalog.novels.find((n) => n.id === 'valley')?.total_chapters ?? 149)} ${esc(isEn ? 'Bilingual Chapters' : 'فصلاً ثنائي اللغة')}</small>
               </span>
               ${iconSvg(isEn ? 'arrowRight' : 'arrowLeft')}
             </a>`

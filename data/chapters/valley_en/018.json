@@ -1,10 +1,12 @@
 {
-  "chapter_number": 18,
+  "number": 18,
   "title": "The Bell's Fall",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3917,
   "paragraphs": [
     "After wedging a timber prop beneath the sunken floorboard at first light, the assault arrived in the pale wash of morning, before the breakfast broth had even cooled.",
     "He was pegging damp shirts along a cord beside the window while Ren stood at the hearth stirring the pottage in the iron pot. No war-horns heralded them, no battle cries rang across the clearing, no stark omen marched before their ranks. Only the river-sparrows abruptly ceased alighting along the courtyard coping.",
@@ -204,6 +206,5 @@
     "“So do I. Come inside before this downpour drenches you.”",
     "The chained bell sat black and dripping beyond the low fence while Ren held her post beside timber shutters with her brother standing flush at her shoulder.",
     "The last coal hissed out in the grate; beyond the stones that trussed relic dripped rain silent and dead while two distant guard-lanterns flickered once at the forest bend before sinking back into drizzle."
-  ],
-  "word_count": 3917
+  ]
 }

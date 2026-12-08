@@ -1,10 +1,12 @@
 {
-  "chapter_number": 12,
+  "number": 12,
   "title": "Season of Cinders",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "An empty kettle rattles louder than a brimming pot; half the watchmen shout down the lane only because their fingers shake behind their ash staves.",
   "epigraph_source": "— Kitchen Saying Among Day-Laborers —",
+  "word_count": 3167,
   "paragraphs": [
     "Autumn came to the house by way of the roof, soon after the boy fished the charred Bell-brand splinter from the foundation ditch and buried it deep under hearth ash beyond the wall.",
     "Dead leaves drifted onto the kitchen flags through the long fissure above the grate, followed by rain and sodden clods of mud. On the first day Shin lined three bowls beneath the drip, on the second five, and by the third he announced with mock pride that the cottage owned its own rainwater catch-system and that Ren failed to appreciate real engineering.",
@@ -60,6 +62,5 @@
     "An hour later the bar faded to gray, though the flags stayed freezing and five neat dots of black cinder dotted the newest board before vanishing in daylight; Shin drove his stubby nail straight into that plank to betray any future shift.",
     "At month’s end the carpenter returned their pine shingle with house and fence planed smooth, leaving only the notched escape arrow: “Planks warp and roofs turn sour; keep your exit in your skull.”",
     "They set the new kettle beside the hearth with their escape path clear, yet the quiet snapped at once: Lloyd’s thermal iron strip flared sharp ice-blue by the grate while three tall figures bearing copper rods stepped onto the opposite bank, staring straight at their window."
-  ],
-  "word_count": 3142
+  ]
 }

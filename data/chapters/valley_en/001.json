@@ -1,10 +1,12 @@
 {
-  "chapter_number": 1,
+  "number": 1,
   "title": "Remnants of Hope",
-  "arc_number": "Arc I",
-  "arc_title": "Remnants of Hope",
+  "arc": 1,
+  "arc_name": "Remnants of Hope",
+  "novel": "valley",
   "epigraph": "It is not frost alone that takes a traveler in the Valley, but the foolish ease of assuming tomorrow owes you a warm loaf.",
   "epigraph_source": "— Worn Engraving on a Valley Threshold Stone —",
+  "word_count": 4120,
   "paragraphs": [
     "Night did not fall upon the forest; night crept out from within it.",
     "It slithered between the gnarled boles of the ancient pines, seeped upward along fissures torn into the earth by subterranean roots, and coiled across the cavern’s mouth until it seemed the timberland had shut its solitary, brooding eye, leaving only a meager chink for the world to draw breath. No moon pierced the gloom. What faint, sickly luster filtered beneath the interlaced canopy was insufficient to trace a trail, yet ample enough to betray the shapes one dreaded to behold: the jagged teeth of slate, a stray tendril of bracken stirring without wind, and a slick, dark seep at the threshold that had not been there before twilight.",
@@ -170,6 +172,5 @@
     "Shin paused and looked back at the mouth of the hollow. “That cave was the only place we had...”",
     "Ren laid her hand on his shoulder. “It is no sanctuary any longer. We will find a better place.”",
     "He gripped her wool cuff with the hand hiding the white pebble and matched her stride down the slope; and just as they reached the first tree-line, a faint bronze chime drifted up from far below in the valley mist—belonging to no village or trapper, but to whatever was hunting them, so they quickened their pace under the pines."
-  ],
-  "word_count": 4096
+  ]
 }

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 34,
+  "number": 34,
   "title": "The Water That Remembers",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 4984,
   "paragraphs": [
     "The crimson thread snapped off at the border flagstones before it ever reached the first trees of the wood.",
     "Ren tracked it to the fringes of the city, though it surfaced only when her palm pressed rock or timber. For a breath she caught it beneath the grit before it slipped free—a cold tremor running from her fingertips into her wrist, leaving behind a question she had no measure to weigh.",
@@ -174,6 +176,5 @@
     "In the deepest dark of the night, the dampness beneath the floorboards stirred once. The plaster did not part, the white glare did not wake, and no likeness of mother or father returned; only a single bead of water crept across the wood toward the iron box and halted just shy of its metal rim.",
     "Ren watched it and kept her distance; her brother looked at it when she woke him and asked for no explanation. At daybreak Gohan entered one spare line in his ledger: “*The water set forth, yet did not arrive.*”",
     "Gohan shut the ledger and stoppered his inkwell upon the table, while Shin smothered the last coal on the hearth under a handful of cold ash, leaving the iron box latched upon the timber shelf in the gray hush of dawn."
-  ],
-  "word_count": 4984
+  ]
 }

@@ -1,10 +1,12 @@
 {
-  "chapter_number": 31,
+  "number": 31,
   "title": "The Southern Rider",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3868,
   "paragraphs": [
     "The tavern-keeper coined the phrase “Season of Kinship,” though the city’s markets had never heard of such a custom.",
     "It was Lina who invented the name. During the week grain prices plummeted and her own larder swelled with potatoes, lentils, and salt-cured fish, she declared that folk gathered round the common board not out of sudden affection for one another, but because bread had grown cheap. She dubbed it the “Time of Kinship,” if only to lend hunger a gentler title.",
@@ -190,6 +192,5 @@
     "Ahead waited their riverbank cottage. Behind them lay a city not yet scrubbed from living memory. And vaulted above, the Eternal Rift enfolds the world—older than the Garden, the Floating Palace, the ancient rulers, older than Shin and Ren—issuing no command, granting no reprieve, offering no answer.",
     "Brother and sister pressed onward along the river lane, each bearing a burden no other soul could carry on his behalf.",
     "Evening clouds gathered slowly over the river bend as the market clamor fell away pace by pace behind them; when the threshold of their cottage came into view at the end of the quiet lane, Ren slowed her stride at the faint streak of white laid across the timber sill."
-  ],
-  "word_count": 3868
+  ]
 }

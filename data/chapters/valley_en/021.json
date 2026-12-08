@@ -1,10 +1,12 @@
 {
-  "chapter_number": 21,
+  "number": 21,
   "title": "The Brass Straightedge",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3955,
   "paragraphs": [
     "Nearly nine months had passed since they first came to the house; Ren had ceased keeping count of the days, but Shin had not. He scored them into the timber beside the kitchen hearth, one notch for every sunrise, dividing them across monthly notches lest the entire room become a web of scarred wood.",
     "“Why have you carved nearly two hundred and fifty lines split by eight finished notches into the ninth here?” Ren asked when she came upon his tally.",
@@ -264,6 +266,5 @@
     "“I’ll haul those two pine slats from outside right now.”",
     "Maryam strapped fresh linen round Ren’s lame shoulder: “Finish that roof patch before dusk settles.”",
     "“I will set that down in the ledger,” Shin said."
-  ],
-  "word_count": 3955
+  ]
 }

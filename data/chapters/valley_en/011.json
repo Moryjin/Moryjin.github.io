@@ -1,10 +1,12 @@
 {
-  "chapter_number": 11,
+  "number": 11,
   "title": "Water Flowing Back",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 2447,
   "paragraphs": [
     "When they returned from town and a fresh tremor subsided under the floorboards, Ren stood in the middle of the kitchen staring up at the unbroken beams. “The walls held.” Then her gaze dropped to the cold hearthstone where they had left the fireproof white registry sheet; only a damp smear of dark ink lay on the ash. The page had vanished while they were gone, and a cold knot tightened in her stomach, for she knew how to meet a blow that struck, not a threat that lifted its own records out of the quiet.",
     "Shin sat by the fire clutching the box where they had moved the amber weight; its lid stayed shut, yet a thin glow leaked through the seams. He gave the case a nervous rattle and looked up. “Ren, how didn’t the roof come down on us?”",
@@ -50,6 +52,5 @@
     "All that remained of the tremor was a film of gray grit along the windowsill. Shin swept the dust into his palm and flung it past the fence instead of brushing it indoors; when Ren remarked it changed very little, he answered with boyish stubbornness, “Refusing to leave this house every scrap that drops on it.”",
     "She looked at his mud-streaked hand, then glanced toward the rear track. Saying no more, her brother tapped a dry pine shim into the rear casement groove so the sash would fly wide at a single shove, while Ren planted two flat stones upright along the ditch lip to gauge any fresh slip in the wet bank.",
     "Shin hoisted the next stone while Ren pulled the hemp knot tight across the northern breach in the rain, when heavy boots crunched along the upper trench lip and a charred stake branded with the Bell-Bearers’ crest slammed into mud two paces off. Through driving mist they caught two gray cloaks darting back behind cypress trunks, forcing both siblings inside with weapons bare."
-  ],
-  "word_count": 2447
+  ]
 }

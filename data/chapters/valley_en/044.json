@@ -1,10 +1,12 @@
 {
-  "chapter_number": 44,
+  "number": 44,
   "title": "Gohan of Old",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3767,
   "paragraphs": [
     "Gohan carried the weight of decades in his gaze rather than in the tally of his years.",
     "He looked at the world with an old surveyor’s eyes—carrying a ledger packed with cramped notes, remembering cities wiped off old charts, sitting beneath the Rift’s glare as if reading a book whose pages had been written after their owner vanished.",
@@ -170,6 +172,5 @@
     "At the damp bend, the scholar spotted a smear of singed paper-ash clinging to his boot-heel; blowing it clear, he knew they had not carried the split charts out unscathed.",
     "Gohan marched in the file, his satchel bearing a torn leaf, a broken pen, and a map he no longer possessed alone.",
     "The chronicler settled the satchel strap across his shoulder and fell in at the rear of the file, morning dew dampening the ragged edge of the torn folio folded between his fingers."
-  ],
-  "word_count": 3767
+  ]
 }

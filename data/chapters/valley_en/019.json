@@ -1,10 +1,12 @@
 {
-  "chapter_number": 19,
+  "number": 19,
   "title": "Iron Shards",
-  "arc_number": "Arc II",
-  "arc_title": "The River's Threshold",
+  "arc": 2,
+  "arc_name": "The River's Threshold",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 5266,
   "paragraphs": [
     "Once the lad slashed the rope at daybreak and wedged the silent bronze bell deep into frozen mud till it ceased trembling, the house stopped making much sound.",
     "The quiet brought only uneasy rest. The walls stood too still, the river ran bare, and the black door stayed shut as though it had forgotten why it knocked. Even the coffer holding the town’s trace lay mute, clamped tight like a mouth over an unasked question.",
@@ -389,6 +391,5 @@
     "Ren touched a spark to it, and the dry pitch caught slowly. They all gathered round the flames. The coffer was not among them; it remained inside their front chamber, behind two stout walls, under the unblinking watch of the three pieces of iron.",
     "The eastern track stayed unmapped and the bell’s trace lingered beyond the yard stones, yet dry pitch snapped warm against their aching knees.",
     "In the front room all three iron shards stayed dead still beneath their clamped tin lid while Gohan strapped his charts for morning and only winter gusts tapped softly against the repaired window latch."
-  ],
-  "word_count": 5266
+  ]
 }

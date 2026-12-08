@@ -1,10 +1,12 @@
 {
-  "chapter_number": 41,
+  "number": 41,
   "title": "Ladder to the Rooftops",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 3188,
   "paragraphs": [
     "The climb to the city rooftops began with a rickety pine ladder Shin uncovered behind a collapsed storehouse.",
     "It came about through an offhand error, or a stray suggestion from Nader, or because the boy had uncovered an old set of rungs tucked behind a ruined storehouse and declared that it looked as though it led somewhere better. Ren did not ask him why he placed his faith in things that appeared dilapidated; such an inquiry required more time than they had to spare.",
@@ -189,6 +191,5 @@
     "“I am merely giving it a date.”",
     "They climbed down from the roof. Below, grain, flasks, and bandages lay divided among six packs, and the black stone sat gone without clearing anyone. Above the clouds the Citadel and Five Rings hung unmoved; below, neighbors told what their own eyes saw instead of trading one rumor, the boy fixed a rung before stepping, and Ren asked before touching an omen.",
     "Down in the tavern yard, Shin lashed the provision sacks fast to the mended ladder-rung, and Lina turned the heavy iron key in the larder lock before their last night on the road fell."
-  ],
-  "word_count": 3188
+  ]
 }

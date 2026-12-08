@@ -1,6 +1,6 @@
 /**
  * reader-view.js — Immersive Bilingual Literary Reader (AR Amiri / EN Crimson Text)
- * Lazy-loads any of the 414 chapters on demand, preserves scroll on AR<->EN toggle,
+ * Lazy-loads any of the 392 chapters on demand, preserves scroll on AR<->EN toggle,
  * supports 3 reading surfaces (Auto/Paper/Night), font controls, and keyboard shortcuts.
  */
 import { iconSvg } from '../icons.js';

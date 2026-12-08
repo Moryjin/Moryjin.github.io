@@ -1,10 +1,12 @@
 {
-  "chapter_number": 5,
+  "number": 5,
   "title": "The Surveyors' Trail",
-  "arc_number": "Arc I",
-  "arc_title": "Remnants of Hope",
+  "arc": 1,
+  "arc_name": "Remnants of Hope",
+  "novel": "valley",
   "epigraph": "Clean charcoal and limestone settle turbid water well enough, yet no filter on earth strains out a terror once your own eyes have drunk it.",
   "epigraph_source": "— Dyemaker’s Marginalia by the White River —",
+  "word_count": 3041,
   "paragraphs": [
     "Shin and Ren cleared the rugged stone bluffs as the morning sun crested the ridges after slipping away overnight through rocky gullies past the toll-station, leaving behind the roar of the flume and the chasm of the severed span.",
     "For the first time since their harrowing flight from the cave, the horizon opened broad and unconfined before them, devoid of the suffocating pine canopy that had choked the sky for leagues. The land rolled downward in undulating meadows of pale silvery-gray grass, swaying under a pure mountain breeze laden with the scent of sun-warmed earth and wild lavender.",
@@ -101,6 +103,5 @@
     "“We made it past the edge, Ren,” Shin said, squeezing her fingers.",
     "Ren looked toward the southern ridges where the mountains of the Valley stood lit in the distance, then tied her pack to her hip. “Yes, little brother... we’re done running in the dark. Now the real march down this valley begins.”",
     "Leaned forward to pinch the lamp wick and sleep, only for the white cave-stone upon the boards to shudder; across the timber floor, the scored honey-glass weight rolled by itself toward the dark stairwell and halted directly above the cellar hatch."
-  ],
-  "word_count": 3016
+  ]
 }

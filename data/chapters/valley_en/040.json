@@ -1,10 +1,12 @@
 {
-  "chapter_number": 40,
+  "number": 40,
   "title": "The Canal Keeper",
-  "arc_number": "Arc III",
-  "arc_title": "The Great City",
+  "arc": 3,
+  "arc_name": "The Great City",
+  "novel": "valley",
   "epigraph": "",
   "epigraph_source": "",
+  "word_count": 5025,
   "paragraphs": [
     "Jaber dwelt beside the ancient sluiceways.",
     "His dwelling sat cramped and cluttered, doorless to the weather, with a thick hawser hanging from the lintel beam where a leaf belonged. Shin remarked that the doorway suited a man said to hate doors; Jaber answered that a door was the one contrivance folk had the nerve to kick in and then brag they had entered.",
@@ -304,6 +306,5 @@
     "“Ask who profited from its survival.”",
     "No reply came. The canal crept slowly through the dark, the weir ropes hummed taut in the wind, and the supply handcart rested under its canvas along the bank, a thin sheen of rainwater pooling on the boards without reflecting the sky.",
     "At the first gray streak of dawn, Jaber unhitched the survey cord from the sluice stake for one final sounding before turning back toward the inn yard for their last full day checking the eaves and balancing packs; they fell in behind him single file while the cold rush of the canal faded at their heels."
-  ],
-  "word_count": 5025
+  ]
 }
