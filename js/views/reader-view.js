@@ -83,8 +83,8 @@ export async function renderReaderView(container, ctx) {
         <h1 id="view-heading" tabindex="-1" class="reader-header__title">${esc(data.title)}</h1>
         <div class="btn-row" style="justify-content:center;margin-top:10px;">
           <span class="pill pill--accent ltr-token">${data.number} / ${meta.total}</span>
-          <span class="pill ltr-token">${data.wordCount.toLocaleString()}</span>
-          <span class="pill">${minutes} ${esc(t(lang, 'readerMinutes'))}</span>
+          <span class="pill">${data.wordCount.toLocaleString()} ${esc(isChapterEn ? 'words' : 'كلمة')}</span>
+          <span class="pill">${minutes} ${esc(isChapterEn ? 'min read' : 'دقيقة قراءة')}</span>
         </div>
         ${
           data.epigraph

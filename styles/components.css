@@ -11,6 +11,12 @@
   color: var(--accent);
 }
 
+.eyebrow svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
 .pill {
   display: inline-flex;
   align-items: center;
@@ -22,6 +28,12 @@
   border: 1px solid var(--border-hairline);
   background: var(--bg-subtle);
   color: var(--ink-secondary);
+}
+
+.pill svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
 }
 
 .pill--ok {
@@ -493,6 +505,23 @@ html[lang="en"] .novel-card__title {
 
 .arc-trigger:hover {
   background: var(--bg-subtle);
+}
+
+.arc-trigger svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  transition: transform 0.2s var(--ease-spring);
+}
+
+.arc-trigger[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.chapter-link svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
 }
 
 .arc-chapters {

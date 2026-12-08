@@ -7,4 +7,9 @@
 - **السبب الجذري (`Root Cause`)**: كتابة الملف سابقاً بـ `PowerShell Set-Content -Encoding UTF8` (التي تضيف BOM في PowerShell 5.1).
 - **البروتوكول الوقائي (`Future Prevention Protocol`)**: تنظيف `\ufeff` دائماً عند قراءة البصمات (`normalizeHexDigest` و `parseSha256Sums`) وتأكيد صيغة `^[0-9a-f]{64}$` عبر اختبارات `verifier.test.mjs` و `catalog.test.mjs`.
 
+### 2. تثبيت أبعاد أيقونات `SVG` المدمجة وشريط التنقل على شاشات `390px`
+- **الخطأ / الملاحظة (`Mistake`)**: في الفحص البصري الأول للمتصفح، تمددت بعض أيقونات `SVG` المدمجة داخل `.eyebrow` و `.pill` و `.chapter-link` لأنها لم تحمل `width`/`height` صريحة، وتجاوز العنصر الرابع في `<nav>` عرض `390px`.
+- **السبب الجذري (`Root Cause`)**: عنصر `<svg>` داخل `flex` بدون أبعاد صريحة يأخذ المساحة الكاملة في `Chromium` عندما لا يوجد قيد `width`/`height` على الأب أو الـ `svg`.
+- **البروتوكول الوقائي (`Future Prevention Protocol`)**: إضافة `class="ui-icon" width="18" height="18"` داخل `iconSvg()` وقواعد حجم صريحة في `layout.css` و `components.css` مع شبكة `grid-template-columns: repeat(4, minmax(0, 1fr))` لشريط التنقل على الموبايل.
+
 </div>

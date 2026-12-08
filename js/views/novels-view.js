@@ -27,8 +27,8 @@ export function renderNovelsView(container, ctx) {
         <p class="section-head__desc">${esc(t(lang, 'novelsPageDesc'))}</p>
       </div>
       <div class="btn-row">
-        <span class="pill pill--accent ltr-token">${catalog.total_chapters_bilingual} CH</span>
-        <span class="pill ltr-token">${(isEn ? catalog.total_words_en : catalog.total_words_ar).toLocaleString()} ${esc(t(lang, 'wordsCount'))}</span>
+        <span class="pill pill--accent">${catalog.total_chapters_bilingual} ${esc(t(lang, 'chaptersCount'))}</span>
+        <span class="pill">${(isEn ? catalog.total_words_en : catalog.total_words_ar).toLocaleString()} ${esc(t(lang, 'wordsCount'))}</span>
       </div>
     </div>
 
@@ -59,7 +59,7 @@ export function renderNovelsView(container, ctx) {
               </div>
               <div class="novel-card__body">
                 <div class="btn-row">
-                  <span class="pill pill--accent">${n.arcs.length} ${esc(t(lang, 'arcsCount'))}</span>
+                  <span class="pill pill--accent">${n.arcs.length === 1 ? (isEn ? '1 Arc' : 'أرك واحد') : `${n.arcs.length} ${esc(t(lang, 'arcsCount'))}`}</span>
                   <span class="pill">${n.total_chapters} ${esc(t(lang, 'chaptersCount'))}</span>
                 </div>
                 <h2 class="novel-card__title">${esc(isEn ? n.title_en : n.title_ar)}</h2>

@@ -146,7 +146,7 @@ export function renderHomeView(container, ctx) {
               <div class="novel-card__body">
                 <div class="btn-row">
                   <span class="pill pill--accent">${n.total_chapters} ${esc(t(lang, 'chaptersCount'))}</span>
-                  <span class="pill ltr-token">${(isEn ? n.total_words_en : n.total_words_ar).toLocaleString()}</span>
+                  <span class="pill">${(isEn ? n.total_words_en : n.total_words_ar).toLocaleString()} ${esc(t(lang, 'wordsCount'))}</span>
                 </div>
                 <h3 class="novel-card__title">${esc(isEn ? n.title_en : n.title_ar)}</h3>
                 <p class="novel-card__desc">${esc(isEn ? n.description_en : n.description_ar)}</p>
