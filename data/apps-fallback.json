@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-08",
+  "apps": [
+    {
+      "id": "moriyumi",
+      "repo": "Moryjin/Moriyumi",
+      "name_ar": "موريومي",
+      "name_en": "Moriyumi",
+      "tagline_ar": "خزنة العقل الثاني والملاحظات أوفلاين 100%",
+      "tagline_en": "100% Offline Arabic Second-Brain Vault",
+      "category": "productivity",
+      "accent": "#2E8B57",
+      "icon": "assets/icons/moriyumi.png",
+      "banner": "assets/banners/moriyumi.png",
+      "pages_url": "https://moryjin.github.io/Moriyumi/",
+      "repo_url": "https://github.com/Moryjin/Moriyumi",
+      "release_url": "https://github.com/Moryjin/Moriyumi/releases/tag/v5.2.0",
+      "version": "v5.2.0",
+      "published_at": "2026-12-08T02:12:31Z",
+      "apk_name": "moriyumi-v5.2.0-kotlin.apk",
+      "apk_size": 10105966,
+      "apk_url": "https://github.com/Moryjin/Moriyumi/releases/download/v5.2.0/moriyumi-v5.2.0-kotlin.apk",
+      "apk_sha256": "ebbf6d6a842af162368b97ed7afc4b9aa594ee37849d7e9fd60bfce2fc3a20ec",
+      "aab_name": "moriyumi-v5.2.0-play.aab",
+      "aab_size": 13770410,
+      "aab_url": "https://github.com/Moryjin/Moriyumi/releases/download/v5.2.0/moriyumi-v5.2.0-play.aab",
+      "aab_sha256": "10050ba6abc001e64ba41e1cd6660055455f478a7993daa43d502c8a20ce4fa8",
+      "highlights_ar": [
+        "تأمين محلي وحذف آمن مؤكد بدون بيانات تجريبية",
+        "مؤقت تركيز صارم وهدف يومي تكيفي وغابة الأفكار",
+        "استوديو مخططات انسيابية + نسخ احتياطي لـ Google Drive",
+        "واجهة زجاجية ثنائية الألواح للتابلت (نهاري ومظلم)"
+      ],
+      "highlights_en": [
+        "100% offline local vault with confirmed safe note deletion",
+        "Strict focus timer, adaptive daily goal, streaks, and Idea Forest",
+        "Flowchart studio plus encrypted Google Drive backup",
+        "Two-pane adaptive Tablet studio in Dark and Light modes"
+      ]
+    },
+    {
+      "id": "sakinah",
+      "repo": "Moryjin/sakinah-islamic-library",
+      "name_ar": "سكينة",
+      "name_en": "Sakinah",
+      "tagline_ar": "المكتبة الإسلامية العربية الموقّعة أوفلاين (0% AI)",
+      "tagline_en": "0% AI Signed Offline Arabic Islamic Library",
+      "category": "knowledge",
+      "accent": "#B8860B",
+      "icon": "assets/icons/sakinah.png",
+      "banner": "assets/banners/sakinah.png",
+      "pages_url": "https://moryjin.github.io/sakinah-islamic-library/",
+      "repo_url": "https://github.com/Moryjin/sakinah-islamic-library",
+      "release_url": "https://github.com/Moryjin/sakinah-islamic-library/releases/tag/v4.0.0",
+      "version": "v4.0.0",
+      "published_at": "2026-12-08T02:51:12Z",
+      "apk_name": "sakinah-v4.0.0-kotlin.apk",
+      "apk_size": 4788678,
+      "apk_url": "https://github.com/Moryjin/sakinah-islamic-library/releases/download/v4.0.0/sakinah-v4.0.0-kotlin.apk",
+      "apk_sha256": "08e0771cc6e1c28554fbe9f2380c4ff1c5d98155e1fd9126bc7dd21e0417dee0",
+      "aab_name": "sakinah-v4.0.0-play.aab",
+      "aab_size": 8608809,
+      "aab_url": "https://github.com/Moryjin/sakinah-islamic-library/releases/download/v4.0.0/sakinah-v4.0.0-play.aab",
+      "aab_sha256": "74cf3879bf7c10abc8521fd07b9071ea191643283ef46fed9b9efb654a2ad9f4",
+      "highlights_ar": [
+        "القرآن الكريم كاملاً (114 سورة) + 48 كتاباً من التراث",
+        "كتب الحديث الصحيحة والأذكار والبحث الفوري أوفلاين",
+        "قبة مواقيت الصلاة الشمسية الحية وبوصلة قبلة 60fps",
+        "واجهة زجاجية نهاري/مظلم + شريط تنقل للتابلت"
+      ],
+      "highlights_en": [
+        "Complete 114-Surah Quran and 48 curated classical Islamic books",
+        "Verified Hadith collections, Adhkar, and instant offline search",
+        "Live solar prayer dome and 60fps precision Qibla compass",
+        "Dark and Light glass UI with adaptive Tablet navigation"
+      ]
+    },
+    {
+      "id": "siraj",
+      "repo": "Moryjin/siraj",
+      "name_ar": "سراج",
+      "name_en": "Siraj",
+      "tagline_ar": "مراسلة عربية مفتوحة المصدر عبر الشبكة المحلية والبلوتوث",
+      "tagline_en": "Open-Source Arabic Wi-Fi LAN & Bluetooth Messenger",
+      "category": "messaging",
+      "accent": "#0E7490",
+      "icon": "assets/icons/siraj.png",
+      "banner": "assets/banners/siraj.png",
+      "pages_url": "https://moryjin.github.io/siraj/",
+      "repo_url": "https://github.com/Moryjin/siraj",
+      "release_url": "https://github.com/Moryjin/siraj/releases/tag/v8.0.0",
+      "version": "v8.0.0",
+      "published_at": "2026-12-08T03:10:09Z",
+      "apk_name": "siraj-v8.0.0-kotlin.apk",
+      "apk_size": 32489192,
+      "apk_url": "https://github.com/Moryjin/siraj/releases/download/v8.0.0/siraj-v8.0.0-kotlin.apk",
+      "apk_sha256": "c03df1927b4f5a03b44c2869466a23a73c2c4d824af8c3cdeca1763d416c3867",
+      "aab_name": "siraj-v8.0.0-play.aab",
+      "aab_size": 20312208,
+      "aab_url": "https://github.com/Moryjin/siraj/releases/download/v8.0.0/siraj-v8.0.0-play.aab",
+      "aab_sha256": "24eb4b171bb1616d63cc16e67186deaa03e0397f397327024bed20b3b66b380b",
+      "highlights_ar": [
+        "غرف دردشة فورية عبر Wi-Fi LAN وبلوتوث بدون إنترنت",
+        "تشفير محلي قوي وخصوصية كاملة بلا ذكاء اصطناعي",
+        "توافق بروتوكولي 37/37 مع Siraj Reborn",
+        "تصميم زجاجي مظلم ونهاري مع دعم التابلت وتوقيع دائم"
+      ],
+      "highlights_en": [
+        "Direct Wi-Fi LAN and Bluetooth messaging rooms without internet",
+        "Strong local encryption and strict zero-AI privacy",
+        "Verified 37/37 shared protocol parity with Siraj Reborn",
+        "Dark and Light glass UI with Tablet studio and permanent signing"
+      ]
+    },
+    {
+      "id": "siraj-reborn",
+      "repo": "Moryjin/siraj-reborn",
+      "name_ar": "سراج ريبورن",
+      "name_en": "Siraj Reborn",
+      "tagline_ar": "الجيل المتجدد من سراج بواجهة حديثة وتوافق كامل 37/37",
+      "tagline_en": "Reborn Arabic Messenger UI with Full 37/37 Siraj Parity",
+      "category": "messaging",
+      "accent": "#C26D2D",
+      "icon": "assets/icons/siraj-reborn.png",
+      "banner": "assets/banners/siraj-reborn.png",
+      "pages_url": "https://moryjin.github.io/siraj-reborn/",
+      "repo_url": "https://github.com/Moryjin/siraj-reborn",
+      "release_url": "https://github.com/Moryjin/siraj-reborn/releases/tag/v3.0.0",
+      "version": "v3.0.0",
+      "published_at": "2026-12-08T03:11:16Z",
+      "apk_name": "siraj-reborn-v3.0.0-kotlin.apk",
+      "apk_size": 32661556,
+      "apk_url": "https://github.com/Moryjin/siraj-reborn/releases/download/v3.0.0/siraj-reborn-v3.0.0-kotlin.apk",
+      "apk_sha256": "8f72ebb74910ab95e7a2b7667d25efe1cae26bbd000339292d544601086858bc",
+      "aab_name": "siraj-reborn-v3.0.0-play.aab",
+      "aab_size": 20737704,
+      "aab_url": "https://github.com/Moryjin/siraj-reborn/releases/download/v3.0.0/siraj-reborn-v3.0.0-play.aab",
+      "aab_sha256": "37d9ccb55dae2cd45c7fe20c5a90175ca33068c6428e7c1c6dc80e64d185c798",
+      "highlights_ar": [
+        "تجربة مراسلة عربية حديثة وخالية 100% من AI والإعلانات",
+        "توافق كامل 37/37 مع محرك وغرف سراج v8.0.0",
+        "ثيم مظلم ونهاري متوازن مع شريط تابلت تكيفي",
+        "توقيع رقمي RSA-2048 دائم للترقيات الآمنة"
+      ],
+      "highlights_en": [
+        "Modern Arabic messenger interface with 0% AI and zero ads",
+        "Complete 37/37 interoperability with Siraj v8.0.0 rooms",
+        "Balanced Dark and Light themes with adaptive Tablet rail",
+        "Permanent RSA-2048 release signing for seamless upgrades"
+      ]
+    }
+  ]
+}

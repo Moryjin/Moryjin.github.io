@@ -1,0 +1,25 @@
+name: Moryjin Hub CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run Unit & Catalog Integrity Tests
+        run: node --test tests/verifier.test.mjs tests/releases.test.mjs tests/qr.test.mjs tests/catalog.test.mjs
+      - name: Zero-AI & Clean Markup Gate
+        run: |
+          if grep -rnE "generativelanguage\.googleapis\.com|api\.openai\.com|anthropic\.com/v1" js/ index.html; then
+            echo "ERROR: Prohibited AI endpoint found!"
+            exit 1
+          fi
+          echo "Zero-AI gate passed."

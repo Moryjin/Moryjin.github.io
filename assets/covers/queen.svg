@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="Son of a Queen Cover">
+  <defs>
+    <linearGradient id="qbg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#1E1012"/>
+      <stop offset="60%" stop-color="#110A0C"/>
+      <stop offset="100%" stop-color="#090708"/>
+    </linearGradient>
+    <radialGradient id="qglow" cx="50%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#A63434" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#A63434" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#qbg)"/>
+  <rect width="600" height="900" fill="url(#qglow)"/>
+  <rect x="28" y="28" width="544" height="844" fill="none" stroke="#C89B54" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g fill="none" stroke="#D8B16D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M185 375L212 245L268 308L300 220L332 308L388 245L415 375Z"/>
+    <line x1="185" y1="398" x2="415" y2="398"/>
+    <circle cx="300" cy="204" r="7" fill="#D8B16D"/>
+    <path d="M300 418V472" stroke="#A63434" stroke-width="2.5"/>
+    <circle cx="300" cy="486" r="6" fill="#A63434" stroke="none"/>
+  </g>
+  <text x="300" y="592" text-anchor="middle" fill="#F4EDE2" font-family="Amiri, Georgia, serif" font-size="48" font-weight="700">أنا ابن ملكة</text>
+  <text x="300" y="644" text-anchor="middle" fill="#E3D6C4" font-family="Amiri, Georgia, serif" font-size="30">لا يمكنني منادتها بأمي</text>
+  <text x="300" y="694" text-anchor="middle" fill="#C89B54" font-family="Crimson Text, Georgia, serif" font-size="22" letter-spacing="4">SON OF A QUEEN</text>
+  <line x1="220" y1="732" x2="380" y2="732" stroke="#C89B54" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="300" y="776" text-anchor="middle" fill="#A89F94" font-family="Amiri, Georgia, serif" font-size="21">مأساة قوطية · الكون 27 · 12 فصلاً</text>
+  <text x="300" y="828" text-anchor="middle" fill="#C89B54" font-family="Crimson Text, Georgia, serif" font-size="18" letter-spacing="5">MORIVERSE · MORI</text>
+</svg>

@@ -1,0 +1,137 @@
+/* tokens.css — Calibrated Obsidian/Alabaster Editorial & Spatial Glass System
+ * Built with Modern Web Guidance: color-scheme + meta override + light-dark() tokens.
+ * Zero purple/neon clichés. Singular burnished-gold accent + semantic emerald for verification.
+ */
+
+@font-face {
+  font-family: 'Amiri';
+  src: url('../assets/fonts/Amiri-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Amiri';
+  src: url('../assets/fonts/Amiri-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Amiri';
+  src: url('../assets/fonts/Amiri-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Crimson Text';
+  src: url('../assets/fonts/CrimsonText-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Crimson Text';
+  src: url('../assets/fonts/CrimsonText-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Crimson Text';
+  src: url('../assets/fonts/CrimsonText-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+
+  &:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+  }
+  &:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+  }
+
+  /* Core Neutral Surfaces (Warm Alabaster Light <-> Deep Obsidian Dark) */
+  --bg-canvas: light-dark(#f7f4ee, #0b0a09);
+  --bg-elevated: light-dark(#ffffff, #141210);
+  --bg-subtle: light-dark(#eee8dd, #1c1916);
+  --bg-glass: light-dark(rgba(255, 253, 249, 0.78), rgba(22, 20, 17, 0.78));
+  --bg-glass-strong: light-dark(rgba(255, 253, 249, 0.92), rgba(18, 16, 14, 0.92));
+
+  /* Typography & Ink */
+  --ink-primary: light-dark(#171411, #f3ede3);
+  --ink-secondary: light-dark(#564e44, #aba194);
+  --ink-muted: light-dark(#766c60, #837a6e);
+
+  /* Singular Calibrated Accent (Burnished Gold / Deep Amber) */
+  --accent: light-dark(#8f5f14, #d6a656);
+  --accent-hover: light-dark(#744b0c, #e5ba70);
+  --accent-soft: light-dark(rgba(143, 95, 20, 0.10), rgba(214, 166, 86, 0.14));
+  --accent-border: light-dark(rgba(143, 95, 20, 0.28), rgba(214, 166, 86, 0.34));
+  --accent-ink: light-dark(#ffffff, #141008);
+
+  /* Semantic Status (Verification Emerald & Caution Crimson) */
+  --ok: light-dark(#146c43, #3fb980);
+  --ok-soft: light-dark(rgba(20, 108, 67, 0.11), rgba(63, 185, 128, 0.14));
+  --danger: light-dark(#b42318, #f07167);
+  --danger-soft: light-dark(rgba(180, 35, 24, 0.10), rgba(240, 113, 103, 0.14));
+
+  /* Borders & Specular Glass Rim */
+  --border-hairline: light-dark(rgba(23, 20, 17, 0.10), rgba(243, 237, 227, 0.10));
+  --border-strong: light-dark(rgba(23, 20, 17, 0.18), rgba(243, 237, 227, 0.18));
+  --glass-rim: light-dark(inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.08));
+  --shadow-card: light-dark(0 12px 32px rgba(23, 20, 17, 0.06), 0 16px 40px rgba(0, 0, 0, 0.42));
+  --shadow-modal: light-dark(0 28px 72px rgba(23, 20, 17, 0.20), 0 28px 80px rgba(0, 0, 0, 0.72));
+
+  /* Fonts */
+  --font-ui: 'Cairo', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+  --font-ui-en: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-literary-ar: 'Amiri', Georgia, serif;
+  --font-literary-en: 'Crimson Text', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  /* Geometry & Motion */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --max-width: 1320px;
+}
+
+html[lang="en"] {
+  --font-ui: var(--font-ui-en);
+}
+
+/* Reduced motion & View Transitions hygiene */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+/* Visually hidden accessibility helper */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
