@@ -32,7 +32,7 @@ test('loadAppsWithLiveSync degrades silently to verified fallback on GitHub API 
     storage: null,
   });
   assert.equal(res.status, 'fallback');
-  assert.equal(res.apps.length, 4);
+  assert.equal(res.apps.length, 3);
   assert.equal(res.apps[0].apk_sha256.length, 64);
 });
 

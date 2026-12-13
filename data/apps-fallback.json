@@ -110,50 +110,13 @@
       "highlights_ar": [
         "غرف دردشة فورية عبر Wi-Fi LAN وبلوتوث بدون إنترنت",
         "تشفير محلي قوي وخصوصية كاملة بلا ذكاء اصطناعي",
-        "توافق بروتوكولي 37/37 مع Siraj Reborn",
-        "تصميم زجاجي مظلم ونهاري مع دعم التابلت وتوقيع دائم"
+        "تشفير طرف لطرف (E2EE) وخزنة خاصة محمية",
+        "توقيع رقمي RSA-2048 دائم للترقيات الآمنة"
       ],
       "highlights_en": [
         "Direct Wi-Fi LAN and Bluetooth messaging rooms without internet",
         "Strong local encryption and strict zero-AI privacy",
-        "Verified 37/37 shared protocol parity with Siraj Reborn",
-        "Dark and Light glass UI with Tablet studio and permanent signing"
-      ]
-    },
-    {
-      "id": "siraj-reborn",
-      "repo": "Moryjin/siraj-reborn",
-      "name_ar": "سراج ريبورن",
-      "name_en": "Siraj Reborn",
-      "tagline_ar": "الجيل المتجدد من سراج بواجهة حديثة وتوافق كامل 37/37",
-      "tagline_en": "Reborn Arabic Messenger UI with Full 37/37 Siraj Parity",
-      "category": "messaging",
-      "accent": "#C26D2D",
-      "icon": "assets/icons/siraj-reborn.png",
-      "banner": "assets/banners/siraj-reborn.png",
-      "pages_url": "https://moryjin.github.io/siraj-reborn/",
-      "repo_url": "https://github.com/Moryjin/siraj-reborn",
-      "release_url": "https://github.com/Moryjin/siraj-reborn/releases/tag/v3.0.0",
-      "version": "v3.0.0",
-      "published_at": "2026-12-08T03:11:16Z",
-      "apk_name": "siraj-reborn-v3.0.0-kotlin.apk",
-      "apk_size": 32661556,
-      "apk_url": "https://github.com/Moryjin/siraj-reborn/releases/download/v3.0.0/siraj-reborn-v3.0.0-kotlin.apk",
-      "apk_sha256": "8f72ebb74910ab95e7a2b7667d25efe1cae26bbd000339292d544601086858bc",
-      "aab_name": "siraj-reborn-v3.0.0-play.aab",
-      "aab_size": 20737704,
-      "aab_url": "https://github.com/Moryjin/siraj-reborn/releases/download/v3.0.0/siraj-reborn-v3.0.0-play.aab",
-      "aab_sha256": "37d9ccb55dae2cd45c7fe20c5a90175ca33068c6428e7c1c6dc80e64d185c798",
-      "highlights_ar": [
-        "تجربة مراسلة عربية حديثة وخالية 100% من AI والإعلانات",
-        "توافق كامل 37/37 مع محرك وغرف سراج v8.0.0",
-        "ثيم مظلم ونهاري متوازن مع شريط تابلت تكيفي",
-        "توقيع رقمي RSA-2048 دائم للترقيات الآمنة"
-      ],
-      "highlights_en": [
-        "Modern Arabic messenger interface with 0% AI and zero ads",
-        "Complete 37/37 interoperability with Siraj v8.0.0 rooms",
-        "Balanced Dark and Light themes with adaptive Tablet rail",
+        "End-to-end encryption (E2EE) with isolated Private Vault",
         "Permanent RSA-2048 release signing for seamless upgrades"
       ]
     }

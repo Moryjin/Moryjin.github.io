@@ -4,7 +4,7 @@
  * for 15 minutes, and silently preserves verified fallback assets on rate-limit or offline.
  */
 
-const CACHE_KEY = 'moryjin_hub_releases_cache_v3';
+const CACHE_KEY = 'moryjin_hub_releases_cache_v4';
 const CACHE_TTL_MS = 15 * 60 * 1000;
 
 export function formatBytes(bytes, lang = 'ar') {

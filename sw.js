@@ -1,5 +1,5 @@
 /* sw.js — Network-First App Shell & Offline-Resilient Lazy Chapter Cache for Moryjin Hub */
-const CACHE_NAME = 'moryjin-hub-v6';
+const CACHE_NAME = 'moryjin-hub-v7';
 const APP_SHELL = [
   './',
   './index.html',

@@ -20,8 +20,8 @@ export const COPY = {
 
     heroEyebrow: 'بوابة Moryjin الرسمية · 2 في 1',
     heroTitle: 'تطبيقات أندرويد موقّعة بلا تتبّع، ومكتبة روايات كاملة للقراءة الفورية.',
-    heroSub: 'جميع تطبيقات Moryjin الأربعة بملفات APK رسمية موثّقة ببصمة SHA-256 وتحديث حي من GitHub Releases، إلى جانب روايات الموري فيرس الثلاث كاملةً بالعربية والإنجليزية داخل قارئ واحد سريع.',
-    heroCtaApps: 'تصفّح التطبيقات الأربعة',
+    heroSub: 'جميع تطبيقات Moryjin الرسمية بملفات APK موثّقة ببصمة SHA-256 وتحديث حي من GitHub Releases، إلى جانب روايات الموري فيرس الثلاث كاملةً بالعربية والإنجليزية داخل قارئ واحد سريع.',
+    heroCtaApps: 'تصفّح التطبيقات الرسمية',
     heroCtaNovels: 'اقرأ الروايات الآن',
     heroCtaVerify: 'افحص ملف APK',
 
@@ -121,8 +121,8 @@ export const COPY = {
 
     heroEyebrow: 'Official Moryjin Portal · 2-in-1',
     heroTitle: 'Signed offline Android apps and a complete bilingual novel archive.',
-    heroSub: 'Download all four RSA-2048 signed Moryjin Android releases with live GitHub sync and local SHA-256 verification, or read all three MoriVerse novels in Arabic and English inside one fast reader.',
-    heroCtaApps: 'Browse All 4 Apps',
+    heroSub: 'Download all RSA-2048 signed Moryjin releases with live GitHub sync and local SHA-256 verification, or read all three MoriVerse novels in Arabic and English inside one fast reader.',
+    heroCtaApps: 'Browse Official Apps',
     heroCtaNovels: 'Read Novels Now',
     heroCtaVerify: 'Verify an APK',
 

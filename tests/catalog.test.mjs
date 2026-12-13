@@ -9,8 +9,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const appsData = JSON.parse(readFileSync(path.join(ROOT, 'data/apps-fallback.json'), 'utf8'));
 const catalog = JSON.parse(readFileSync(path.join(ROOT, 'data/novels-catalog.json'), 'utf8'));
 
-test('All 4 official apps have valid icons, banners, URLs, and 64-hex SHA-256 hashes', () => {
-  assert.equal(appsData.apps.length, 4);
+test('All 3 official apps have valid icons, banners, URLs, and 64-hex SHA-256 hashes', () => {
+  assert.equal(appsData.apps.length, 3);
   for (const app of appsData.apps) {
     assert.equal(existsSync(path.join(ROOT, app.icon)), true, `Missing icon: ${app.icon}`);
     assert.equal(existsSync(path.join(ROOT, app.banner)), true, `Missing banner: ${app.banner}`);
