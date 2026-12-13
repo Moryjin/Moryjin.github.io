@@ -13,7 +13,7 @@ const fallback = JSON.parse(readFileSync(new URL('../data/apps-fallback.json', i
 test('parseSha256Sums strips UTF-8 BOM and extracts APK & AAB digests', () => {
   const apkHash = 'a'.repeat(64);
   const aabHash = 'b'.repeat(64);
-  const parsed = parseSha256Sums(`\uFEFF${apkHash}  moriyumi-v5.2.0-kotlin.apk\r\n${aabHash}  moriyumi-v5.2.0-play.aab\n`);
+  const parsed = parseSha256Sums(`\uFEFF${apkHash}  vaelith-v1.0.0-ren-android.apk\r\n${aabHash}  vaelith-v1.0.0-ren-play.aab\n`);
   assert.equal(parsed.apk, apkHash);
   assert.equal(parsed.aab, aabHash);
 });
@@ -38,15 +38,15 @@ test('loadAppsWithLiveSync degrades silently to verified fallback on GitHub API 
 
 test('mergeReleasePayload hydrates live download count and version', () => {
   const merged = mergeReleasePayload(fallback.apps[0], {
-    tag_name: 'v5.3.0',
-    published_at: '2026-12-09T00:00:00Z',
-    html_url: 'https://github.com/Moryjin/Moriyumi/releases/tag/v5.3.0',
+    tag_name: 'v1.0.0',
+    published_at: '2026-12-13T00:00:00Z',
+    html_url: 'https://github.com/Moryjin/Vaelith/releases/tag/v1.0.0',
     body: 'Release notes',
     assets: [
-      { name: 'moriyumi-v5.3.0-kotlin.apk', size: 11_000_000, download_count: 42, browser_download_url: 'https://example.com/a.apk' },
+      { name: 'vaelith-v1.0.0-ren-android.apk', size: 11_000_000, download_count: 42, browser_download_url: 'https://example.com/a.apk' },
     ],
   });
-  assert.equal(merged.version, 'v5.3.0');
+  assert.equal(merged.version, 'v1.0.0');
   assert.equal(merged.downloads, 42);
   assert.equal(merged.source, 'live');
 });

@@ -4,7 +4,7 @@
  * for 15 minutes, and silently preserves verified fallback assets on rate-limit or offline.
  */
 
-const CACHE_KEY = 'moryjin_hub_releases_cache_v1';
+const CACHE_KEY = 'moryjin_hub_releases_cache_v2';
 const CACHE_TTL_MS = 15 * 60 * 1000;
 
 export function formatBytes(bytes, lang = 'ar') {
@@ -56,6 +56,8 @@ export function mergeReleasePayload(fallbackApp, releaseJson) {
   const assets = Array.isArray(releaseJson.assets) ? releaseJson.assets : [];
   const apk = assets.find((a) => typeof a?.name === 'string' && a.name.endsWith('.apk'));
   const aab = assets.find((a) => typeof a?.name === 'string' && a.name.endsWith('.aab'));
+  const winExe = assets.find((a) => typeof a?.name === 'string' && a.name.toLowerCase().endsWith('.exe'));
+  const winZip = assets.find((a) => typeof a?.name === 'string' && /windows.*\.zip$/i.test(a.name));
   const totalDownloads = assets.reduce(
     (sum, a) => sum + (Number.isFinite(a?.download_count) ? a.download_count : 0),
     0
@@ -76,6 +78,12 @@ export function mergeReleasePayload(fallbackApp, releaseJson) {
     aab_name: aab?.name || fallbackApp.aab_name,
     aab_size: aab?.size || fallbackApp.aab_size,
     aab_url: aab?.browser_download_url || fallbackApp.aab_url,
+    win_exe_name: winExe?.name || fallbackApp.win_exe_name,
+    win_exe_size: winExe?.size || fallbackApp.win_exe_size,
+    win_exe_url: winExe?.browser_download_url || fallbackApp.win_exe_url,
+    win_zip_name: winZip?.name || fallbackApp.win_zip_name,
+    win_zip_size: winZip?.size || fallbackApp.win_zip_size,
+    win_zip_url: winZip?.browser_download_url || fallbackApp.win_zip_url,
     downloads: totalDownloads,
     source: 'live',
   };

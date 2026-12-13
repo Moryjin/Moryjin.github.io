@@ -182,6 +182,8 @@ export function populateAppDialog(dialog, app, lang, copyText) {
         <p style="margin:0 0 14px;color:var(--ink-secondary);font-size:0.9rem;">${esc(t(lang, 'qrDesc'))}</p>
         <div class="btn-row">
           <a class="btn btn--primary" href="${esc(app.apk_url)}" rel="noopener noreferrer">${iconSvg('download')} ${esc(t(lang, 'downloadApk'))} (${esc(formatBytes(app.apk_size, lang))})</a>
+          ${app.win_exe_url ? `<a class="btn" href="${esc(app.win_exe_url)}" rel="noopener noreferrer">${iconSvg('download')} ${esc(isEn ? 'Windows Setup' : 'مثبّت ويندوز')}${app.win_exe_size ? ` (${esc(formatBytes(app.win_exe_size, lang))})` : ''}</a>` : ''}
+          ${app.win_zip_url ? `<a class="btn btn--ghost" href="${esc(app.win_zip_url)}" rel="noopener noreferrer">${iconSvg('download')} ${esc(isEn ? 'Windows Portable' : 'ويندوز محمول')}</a>` : ''}
           <a class="btn btn--ghost" href="${esc(app.repo_url)}" target="_blank" rel="noopener noreferrer">${iconSvg('external')} ${esc(t(lang, 'sourceCode'))}</a>
           <a class="btn btn--ghost" href="${esc(app.pages_url)}" target="_blank" rel="noopener noreferrer">${iconSvg('globe')} ${esc(t(lang, 'officialSite'))}</a>
         </div>

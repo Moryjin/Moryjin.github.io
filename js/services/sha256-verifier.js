@@ -50,6 +50,12 @@ export function matchDigestAgainstApps(computedHex, apps) {
     if (normalizeHexDigest(app.aab_sha256) === target) {
       return { matched: true, app, artifactType: 'AAB', digest: target };
     }
+    if (app.win_exe_sha256 && normalizeHexDigest(app.win_exe_sha256) === target) {
+      return { matched: true, app, artifactType: 'Windows Setup EXE', digest: target };
+    }
+    if (app.win_zip_sha256 && normalizeHexDigest(app.win_zip_sha256) === target) {
+      return { matched: true, app, artifactType: 'Windows Portable ZIP', digest: target };
+    }
   }
   return { matched: false, app: null, artifactType: null, digest: target };
 }
