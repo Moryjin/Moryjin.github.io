@@ -7,7 +7,7 @@
   "total_arcs": 12,
   "total_chapters_per_lang": 196,
   "total_chapters_bilingual": 392,
-  "total_words_ar": 477492,
+  "total_words_ar": 478213,
   "total_words_en": 643933,
   "novels": [
     {
@@ -24,7 +24,7 @@
       "status_en": "Complete — Season One",
       "cover": "assets/covers/valley.svg",
       "total_chapters": 149,
-      "total_words_ar": 356656,
+      "total_words_ar": 357377,
       "total_words_en": 488356,
       "arcs": [
         {
@@ -89,7 +89,7 @@
           "name_ar": "الأرك الثاني: عتبة النهر",
           "name_en": "Arc II: The River's Threshold",
           "blurb_ar": "البيت يتحول إلى نظامٍ صغير: خبزٌ وماءٌ وعاداتٌ وتقسيمُ عمل. تظهر القوى الأولى بوصفها مشكلاتٍ لا امتيازات، ويصير السؤال: أي نظامٍ كان قادرًا على معرفة مكانهما؟",
-          "words_ar": 40978,
+          "words_ar": 40963,
           "words_en": 57903,
           "chapters": [
             {
@@ -123,7 +123,7 @@
               "number": 9,
               "title_ar": "دخانٌ عكس الريح",
               "title_en": "Smoke Against the Wind",
-              "words_ar": 2471,
+              "words_ar": 2470,
               "words_en": 3439,
               "file_ar": "data/chapters/valley/009.json",
               "file_en": "data/chapters/valley_en/009.json"
@@ -159,7 +159,7 @@
               "number": 13,
               "title_ar": "حرفٌ على الخشب الرطب",
               "title_en": "A Letter on Wet Wood",
-              "words_ar": 2290,
+              "words_ar": 2293,
               "words_en": 3057,
               "file_ar": "data/chapters/valley/013.json",
               "file_en": "data/chapters/valley_en/013.json"
@@ -186,7 +186,7 @@
               "number": 16,
               "title_ar": "خمسة فوق السحاب",
               "title_en": "Five Above the Clouds",
-              "words_ar": 2564,
+              "words_ar": 2571,
               "words_en": 3301,
               "file_ar": "data/chapters/valley/016.json",
               "file_en": "data/chapters/valley_en/016.json"
@@ -213,7 +213,7 @@
               "number": 19,
               "title_ar": "شظايا الحديد",
               "title_en": "Iron Shards",
-              "words_ar": 3646,
+              "words_ar": 3622,
               "words_en": 5266,
               "file_ar": "data/chapters/valley/019.json",
               "file_en": "data/chapters/valley_en/019.json"
@@ -253,14 +253,14 @@
           "name_ar": "الأرك الثالث: المدينة الكبرى",
           "name_en": "Arc III: The Great City",
           "blurb_ar": "خمسة فصولٍ ترتد إلى الماضي وتكشف محو مدينةٍ على يد إمبراطور الدم، ثم ثلاث سنواتٍ من التدريب والمدينة والصداقة — حتى تبدأ رين رؤية الأسماء الوجودية.",
-          "words_ar": 94865,
+          "words_ar": 95288,
           "words_en": 148406,
           "chapters": [
             {
               "number": 23,
               "title_ar": "هامش الأرشيف",
               "title_en": "The Archive Margin",
-              "words_ar": 1938,
+              "words_ar": 1946,
               "words_en": 2714,
               "file_ar": "data/chapters/valley/023.json",
               "file_en": "data/chapters/valley_en/023.json"
@@ -269,7 +269,7 @@
               "number": 24,
               "title_ar": "فتى يعرف ثمن البطاطا",
               "title_en": "The Price of Potatoes",
-              "words_ar": 2124,
+              "words_ar": 2132,
               "words_en": 2984,
               "file_ar": "data/chapters/valley/024.json",
               "file_en": "data/chapters/valley_en/024.json"
@@ -278,7 +278,7 @@
               "number": 25,
               "title_ar": "مدرسة السكين الخشبية",
               "title_en": "The School of the Wooden Knife",
-              "words_ar": 2991,
+              "words_ar": 3010,
               "words_en": 4403,
               "file_ar": "data/chapters/valley/025.json",
               "file_en": "data/chapters/valley_en/025.json"
@@ -296,7 +296,7 @@
               "number": 27,
               "title_ar": "النقيض الأول",
               "title_en": "The First Antithesis",
-              "words_ar": 2739,
+              "words_ar": 2740,
               "words_en": 3966,
               "file_ar": "data/chapters/valley/027.json",
               "file_en": "data/chapters/valley_en/027.json"
@@ -305,7 +305,7 @@
               "number": 28,
               "title_ar": "نصف الدلو عند الباب",
               "title_en": "Half a Pail at the Door",
-              "words_ar": 3010,
+              "words_ar": 3017,
               "words_en": 4692,
               "file_ar": "data/chapters/valley/028.json",
               "file_en": "data/chapters/valley_en/028.json"
@@ -314,7 +314,7 @@
               "number": 29,
               "title_ar": "المرهم والخطوط البيضاء",
               "title_en": "Ointment and White Lines",
-              "words_ar": 2463,
+              "words_ar": 2465,
               "words_en": 4863,
               "file_ar": "data/chapters/valley/029.json",
               "file_en": "data/chapters/valley_en/029.json"
@@ -323,7 +323,7 @@
               "number": 30,
               "title_ar": "أمير بلا تاج",
               "title_en": "A Crownless Prince",
-              "words_ar": 2421,
+              "words_ar": 2470,
               "words_en": 4648,
               "file_ar": "data/chapters/valley/030.json",
               "file_en": "data/chapters/valley_en/030.json"
@@ -341,7 +341,7 @@
               "number": 32,
               "title_ar": "الجدار الذي يتنفس",
               "title_en": "The Breathing Wall",
-              "words_ar": 2466,
+              "words_ar": 2485,
               "words_en": 3603,
               "file_ar": "data/chapters/valley/032.json",
               "file_en": "data/chapters/valley_en/032.json"
@@ -350,7 +350,7 @@
               "number": 33,
               "title_ar": "نار في اليدين",
               "title_en": "Fire in the Palms",
-              "words_ar": 2075,
+              "words_ar": 2077,
               "words_en": 3002,
               "file_ar": "data/chapters/valley/033.json",
               "file_en": "data/chapters/valley_en/033.json"
@@ -359,7 +359,7 @@
               "number": 34,
               "title_ar": "الماء الذي يتذكر",
               "title_en": "The Water That Remembers",
-              "words_ar": 3501,
+              "words_ar": 3531,
               "words_en": 4984,
               "file_ar": "data/chapters/valley/034.json",
               "file_en": "data/chapters/valley_en/034.json"
@@ -368,7 +368,7 @@
               "number": 35,
               "title_ar": "القصر الطافي",
               "title_en": "The Floating Palace",
-              "words_ar": 2646,
+              "words_ar": 2649,
               "words_en": 3816,
               "file_ar": "data/chapters/valley/035.json",
               "file_en": "data/chapters/valley_en/035.json"
@@ -377,7 +377,7 @@
               "number": 36,
               "title_ar": "بذرة ميرا",
               "title_en": "Mira's Seed",
-              "words_ar": 2650,
+              "words_ar": 2653,
               "words_en": 3700,
               "file_ar": "data/chapters/valley/036.json",
               "file_en": "data/chapters/valley_en/036.json"
@@ -386,16 +386,16 @@
               "number": 37,
               "title_ar": "فرقة بلا أجراس",
               "title_en": "A Bell-less Fellowship",
-              "words_ar": 2837,
+              "words_ar": 2838,
               "words_en": 3988,
               "file_ar": "data/chapters/valley/037.json",
               "file_en": "data/chapters/valley_en/037.json"
             },
             {
               "number": 38,
-              "title_ar": "عشاء مع سالم",
-              "title_en": "Supper with Salem",
-              "words_ar": 4146,
+              "title_ar": "عشاء مع فالين",
+              "title_en": "Supper with Valen",
+              "words_ar": 4164,
               "words_en": 7119,
               "file_ar": "data/chapters/valley/038.json",
               "file_en": "data/chapters/valley_en/038.json"
@@ -404,7 +404,7 @@
               "number": 39,
               "title_ar": "أوعية الفخار",
               "title_en": "Clay Vessels",
-              "words_ar": 2573,
+              "words_ar": 2577,
               "words_en": 4949,
               "file_ar": "data/chapters/valley/039.json",
               "file_en": "data/chapters/valley_en/039.json"
@@ -413,7 +413,7 @@
               "number": 40,
               "title_ar": "حارس القنوات",
               "title_en": "The Canal Keeper",
-              "words_ar": 3087,
+              "words_ar": 3089,
               "words_en": 5025,
               "file_ar": "data/chapters/valley/040.json",
               "file_en": "data/chapters/valley_en/040.json"
@@ -422,7 +422,7 @@
               "number": 41,
               "title_ar": "السلم إلى السطوح",
               "title_en": "Ladder to the Rooftops",
-              "words_ar": 2103,
+              "words_ar": 2134,
               "words_en": 3188,
               "file_ar": "data/chapters/valley/041.json",
               "file_en": "data/chapters/valley_en/041.json"
@@ -431,7 +431,7 @@
               "number": 42,
               "title_ar": "حديقة الدم",
               "title_en": "The Garden of Blood",
-              "words_ar": 2836,
+              "words_ar": 2840,
               "words_en": 4159,
               "file_ar": "data/chapters/valley/042.json",
               "file_en": "data/chapters/valley_en/042.json"
@@ -440,7 +440,7 @@
               "number": 43,
               "title_ar": "التدريب تحت الشق",
               "title_en": "Trials Beneath the Rift",
-              "words_ar": 2248,
+              "words_ar": 2249,
               "words_en": 3525,
               "file_ar": "data/chapters/valley/043.json",
               "file_en": "data/chapters/valley_en/043.json"
@@ -449,7 +449,7 @@
               "number": 44,
               "title_ar": "غوهان القديم",
               "title_en": "Gohan of Old",
-              "words_ar": 2497,
+              "words_ar": 2505,
               "words_en": 3767,
               "file_ar": "data/chapters/valley/044.json",
               "file_en": "data/chapters/valley_en/044.json"
@@ -458,7 +458,7 @@
               "number": 45,
               "title_ar": "النقيض الثاني",
               "title_en": "The Second Antithesis",
-              "words_ar": 2040,
+              "words_ar": 2073,
               "words_en": 3172,
               "file_ar": "data/chapters/valley/045.json",
               "file_en": "data/chapters/valley_en/045.json"
@@ -467,7 +467,7 @@
               "number": 46,
               "title_ar": "قنديل النزل",
               "title_en": "The Inn Lantern",
-              "words_ar": 3015,
+              "words_ar": 3018,
               "words_en": 4560,
               "file_ar": "data/chapters/valley/046.json",
               "file_en": "data/chapters/valley_en/046.json"
@@ -476,7 +476,7 @@
               "number": 47,
               "title_ar": "الشق يلف العالم",
               "title_en": "The Rift Enfolds the World",
-              "words_ar": 2549,
+              "words_ar": 2551,
               "words_en": 4455,
               "file_ar": "data/chapters/valley/047.json",
               "file_en": "data/chapters/valley_en/047.json"
@@ -485,7 +485,7 @@
               "number": 48,
               "title_ar": "نافذة سوق النحاس",
               "title_en": "The Copper Market Window",
-              "words_ar": 2047,
+              "words_ar": 2048,
               "words_en": 3549,
               "file_ar": "data/chapters/valley/048.json",
               "file_en": "data/chapters/valley_en/048.json"
@@ -494,7 +494,7 @@
               "number": 49,
               "title_ar": "خلف دار السجلات",
               "title_en": "Behind the Hall of Records",
-              "words_ar": 2082,
+              "words_ar": 2091,
               "words_en": 3532,
               "file_ar": "data/chapters/valley/049.json",
               "file_en": "data/chapters/valley_en/049.json"
@@ -503,7 +503,7 @@
               "number": 50,
               "title_ar": "الحصاة وميثاق المحو",
               "title_en": "The Pebble and the Erasure Writ",
-              "words_ar": 2658,
+              "words_ar": 2659,
               "words_en": 6180,
               "file_ar": "data/chapters/valley/050.json",
               "file_en": "data/chapters/valley_en/050.json"
@@ -512,16 +512,16 @@
               "number": 51,
               "title_ar": "سقوط صورة",
               "title_en": "The Shattered Likeness",
-              "words_ar": 3256,
+              "words_ar": 3258,
               "words_en": 4846,
               "file_ar": "data/chapters/valley/051.json",
               "file_en": "data/chapters/valley_en/051.json"
             },
             {
               "number": 52,
-              "title_ar": "قنطرة العم داود",
-              "title_en": "Uncle Dawood's Arch",
-              "words_ar": 3297,
+              "title_ar": "قنطرة العم ألدن",
+              "title_en": "Uncle Alden's Arch",
+              "words_ar": 3323,
               "words_en": 4956,
               "file_ar": "data/chapters/valley/052.json",
               "file_en": "data/chapters/valley_en/052.json"
@@ -530,7 +530,7 @@
               "number": 53,
               "title_ar": "نصفا القناع الأبيض",
               "title_en": "Halves of the White Mask",
-              "words_ar": 3251,
+              "words_ar": 3280,
               "words_en": 4731,
               "file_ar": "data/chapters/valley/053.json",
               "file_en": "data/chapters/valley_en/053.json"
@@ -539,7 +539,7 @@
               "number": 54,
               "title_ar": "إمبراطور الدم لا يأتي",
               "title_en": "The Blood Emperor Delays",
-              "words_ar": 2866,
+              "words_ar": 2889,
               "words_en": 4229,
               "file_ar": "data/chapters/valley/054.json",
               "file_en": "data/chapters/valley_en/054.json"
@@ -548,7 +548,7 @@
               "number": 55,
               "title_ar": "الأعمدة المزدوجة",
               "title_en": "The Twin Pillars",
-              "words_ar": 3377,
+              "words_ar": 3407,
               "words_en": 4427,
               "file_ar": "data/chapters/valley/055.json",
               "file_en": "data/chapters/valley_en/055.json"
@@ -566,7 +566,7 @@
               "number": 57,
               "title_ar": "مصاطب الغيم",
               "title_en": "The Cloud-Steps",
-              "words_ar": 3550,
+              "words_ar": 3594,
               "words_en": 5132,
               "file_ar": "data/chapters/valley/057.json",
               "file_en": "data/chapters/valley_en/057.json"
@@ -579,14 +579,14 @@
           "name_ar": "الأرك الرابع: أوتاد التثبيت",
           "name_en": "Arc IV: Stakes of Confirmation",
           "blurb_ar": "خمس سنواتٍ ينتقل فيها الخطر من المطاردة إلى النظام: مدينةٌ تراقب ومجلسٌ يقيس وسجلاتٌ تتوسع، بينما يتسرب أثرُ شين إلى الخارج ويصير الأصدقاء جماعةً تملك قراراتها.",
-          "words_ar": 64101,
+          "words_ar": 64167,
           "words_en": 82521,
           "chapters": [
             {
               "number": 58,
               "title_ar": "ماء الصدأ",
               "title_en": "Rust-Tasting Water",
-              "words_ar": 2295,
+              "words_ar": 2299,
               "words_en": 3044,
               "file_ar": "data/chapters/valley/058.json",
               "file_en": "data/chapters/valley_en/058.json"
@@ -595,7 +595,7 @@
               "number": 59,
               "title_ar": "مجلس التثبيت",
               "title_en": "The Conclave of Confirmation",
-              "words_ar": 2274,
+              "words_ar": 2275,
               "words_en": 2854,
               "file_ar": "data/chapters/valley/059.json",
               "file_en": "data/chapters/valley_en/059.json"
@@ -613,7 +613,7 @@
               "number": 61,
               "title_ar": "المسمار في زقاق الأقمشة",
               "title_en": "The Spike in the Drapers' Lane",
-              "words_ar": 1718,
+              "words_ar": 1725,
               "words_en": 2257,
               "file_ar": "data/chapters/valley/061.json",
               "file_en": "data/chapters/valley_en/061.json"
@@ -622,7 +622,7 @@
               "number": 62,
               "title_ar": "علية المخبز",
               "title_en": "The Bakery Loft",
-              "words_ar": 2038,
+              "words_ar": 2031,
               "words_en": 2600,
               "file_ar": "data/chapters/valley/062.json",
               "file_en": "data/chapters/valley_en/062.json"
@@ -631,7 +631,7 @@
               "number": 63,
               "title_ar": "الحديقة وراء الجسر",
               "title_en": "The Garden Past the Bridge",
-              "words_ar": 1607,
+              "words_ar": 1588,
               "words_en": 2021,
               "file_ar": "data/chapters/valley/063.json",
               "file_en": "data/chapters/valley_en/063.json"
@@ -640,16 +640,16 @@
               "number": 64,
               "title_ar": "علبة الجرس",
               "title_en": "The Bell-Box",
-              "words_ar": 1676,
+              "words_ar": 1675,
               "words_en": 2187,
               "file_ar": "data/chapters/valley/064.json",
               "file_en": "data/chapters/valley_en/064.json"
             },
             {
               "number": 65,
-              "title_ar": "خيط عزة",
-              "title_en": "Azza's Thread",
-              "words_ar": 1542,
+              "title_ar": "خيط تيسا",
+              "title_en": "Tessa's Thread",
+              "words_ar": 1531,
               "words_en": 1908,
               "file_ar": "data/chapters/valley/065.json",
               "file_en": "data/chapters/valley_en/065.json"
@@ -658,7 +658,7 @@
               "number": 66,
               "title_ar": "أوتاد الفناء",
               "title_en": "Stakes in the Yard",
-              "words_ar": 1846,
+              "words_ar": 1858,
               "words_en": 2188,
               "file_ar": "data/chapters/valley/066.json",
               "file_en": "data/chapters/valley_en/066.json"
@@ -667,7 +667,7 @@
               "number": 67,
               "title_ar": "سجل الدم",
               "title_en": "The Blood Registry",
-              "words_ar": 2192,
+              "words_ar": 2194,
               "words_en": 2452,
               "file_ar": "data/chapters/valley/067.json",
               "file_en": "data/chapters/valley_en/067.json"
@@ -685,7 +685,7 @@
               "number": 69,
               "title_ar": "المحقق والآلة الوترية",
               "title_en": "The Inquisitor and the Psaltery",
-              "words_ar": 1711,
+              "words_ar": 1710,
               "words_en": 2081,
               "file_ar": "data/chapters/valley/069.json",
               "file_en": "data/chapters/valley_en/069.json"
@@ -694,7 +694,7 @@
               "number": 70,
               "title_ar": "شبكة التصريف",
               "title_en": "The Drain Grate",
-              "words_ar": 1760,
+              "words_ar": 1763,
               "words_en": 2093,
               "file_ar": "data/chapters/valley/070.json",
               "file_en": "data/chapters/valley_en/070.json"
@@ -712,7 +712,7 @@
               "number": 72,
               "title_ar": "مهرجان المصابيح المكسورة",
               "title_en": "Feast of the Shattered Lanterns",
-              "words_ar": 1889,
+              "words_ar": 1878,
               "words_en": 2727,
               "file_ar": "data/chapters/valley/072.json",
               "file_en": "data/chapters/valley_en/072.json"
@@ -721,7 +721,7 @@
               "number": 73,
               "title_ar": "صناديق الورق",
               "title_en": "The Paper Crates",
-              "words_ar": 1925,
+              "words_ar": 1916,
               "words_en": 2536,
               "file_ar": "data/chapters/valley/073.json",
               "file_en": "data/chapters/valley_en/073.json"
@@ -730,7 +730,7 @@
               "number": 74,
               "title_ar": "سقوط شين",
               "title_en": "The Fall of Shin",
-              "words_ar": 2240,
+              "words_ar": 2243,
               "words_en": 2949,
               "file_ar": "data/chapters/valley/074.json",
               "file_en": "data/chapters/valley_en/074.json"
@@ -775,7 +775,7 @@
               "number": 79,
               "title_ar": "الشمع الأحمر",
               "title_en": "Red Wax",
-              "words_ar": 1941,
+              "words_ar": 1942,
               "words_en": 2771,
               "file_ar": "data/chapters/valley/079.json",
               "file_en": "data/chapters/valley_en/079.json"
@@ -838,7 +838,7 @@
               "number": 86,
               "title_ar": "ليلة الشموس الخمس",
               "title_en": "Night of the Five Suns",
-              "words_ar": 1844,
+              "words_ar": 1883,
               "words_en": 2340,
               "file_ar": "data/chapters/valley/086.json",
               "file_en": "data/chapters/valley_en/086.json"
@@ -847,7 +847,7 @@
               "number": 87,
               "title_ar": "أبواب في الزقاق",
               "title_en": "Doors in the Lane",
-              "words_ar": 1702,
+              "words_ar": 1707,
               "words_en": 2260,
               "file_ar": "data/chapters/valley/087.json",
               "file_en": "data/chapters/valley_en/087.json"
@@ -865,7 +865,7 @@
               "number": 89,
               "title_ar": "وثيقة الأيام السبعة",
               "title_en": "The Seven-Day Deed",
-              "words_ar": 1620,
+              "words_ar": 1644,
               "words_en": 2061,
               "file_ar": "data/chapters/valley/089.json",
               "file_en": "data/chapters/valley_en/089.json"
@@ -874,7 +874,7 @@
               "number": 90,
               "title_ar": "السفينة الأرجوانية",
               "title_en": "The Purple Ship",
-              "words_ar": 2115,
+              "words_ar": 2139,
               "words_en": 2510,
               "file_ar": "data/chapters/valley/090.json",
               "file_en": "data/chapters/valley_en/090.json"
@@ -887,14 +887,14 @@
           "name_ar": "الأرك الخامس: محكمة الشموس",
           "name_en": "Arc V: The Court of Suns",
           "blurb_ar": "يطرق الضوءُ الباب، ثم السقف، ثم النهر، ثم الدفتر. محكمةُ الشموس تختبر الجماعة جولةً بعد جولة — والانتصار ناقصٌ لكنه حقيقي، والشقُّ يبقى مفتوحًا.",
-          "words_ar": 63370,
+          "words_ar": 63528,
           "words_en": 87231,
           "chapters": [
             {
               "number": 91,
               "title_ar": "حين طرق الضوء الباب",
               "title_en": "When Light Knocked Upon the Door",
-              "words_ar": 3200,
+              "words_ar": 3189,
               "words_en": 4566,
               "file_ar": "data/chapters/valley/091.json",
               "file_en": "data/chapters/valley_en/091.json"
@@ -912,7 +912,7 @@
               "number": 93,
               "title_ar": "مائدة الأطباق السبعة",
               "title_en": "Table of Seven Plates",
-              "words_ar": 3689,
+              "words_ar": 3701,
               "words_en": 4828,
               "file_ar": "data/chapters/valley/093.json",
               "file_en": "data/chapters/valley_en/093.json"
@@ -921,7 +921,7 @@
               "number": 94,
               "title_ar": "السلم الدائر",
               "title_en": "The Looping Stair",
-              "words_ar": 3129,
+              "words_ar": 3144,
               "words_en": 4045,
               "file_ar": "data/chapters/valley/094.json",
               "file_en": "data/chapters/valley_en/094.json"
@@ -930,7 +930,7 @@
               "number": 95,
               "title_ar": "الجناح المكسور",
               "title_en": "The Broken Wing",
-              "words_ar": 2700,
+              "words_ar": 2703,
               "words_en": 3601,
               "file_ar": "data/chapters/valley/095.json",
               "file_en": "data/chapters/valley_en/095.json"
@@ -939,7 +939,7 @@
               "number": 96,
               "title_ar": "قاعة الجفون الحجرية",
               "title_en": "Hall of Stone Eyelids",
-              "words_ar": 2445,
+              "words_ar": 2447,
               "words_en": 3527,
               "file_ar": "data/chapters/valley/096.json",
               "file_en": "data/chapters/valley_en/096.json"
@@ -948,7 +948,7 @@
               "number": 97,
               "title_ar": "سيف الذاكرة",
               "title_en": "The Memory Blade",
-              "words_ar": 2119,
+              "words_ar": 2121,
               "words_en": 2795,
               "file_ar": "data/chapters/valley/097.json",
               "file_en": "data/chapters/valley_en/097.json"
@@ -957,7 +957,7 @@
               "number": 98,
               "title_ar": "الشجرة البيضاء",
               "title_en": "The White Tree",
-              "words_ar": 2426,
+              "words_ar": 2476,
               "words_en": 3468,
               "file_ar": "data/chapters/valley/098.json",
               "file_en": "data/chapters/valley_en/098.json"
@@ -984,7 +984,7 @@
               "number": 101,
               "title_ar": "ندبة الحديد البيضاء",
               "title_en": "The White Iron Scar",
-              "words_ar": 2225,
+              "words_ar": 2226,
               "words_en": 3297,
               "file_ar": "data/chapters/valley/101.json",
               "file_en": "data/chapters/valley_en/101.json"
@@ -1002,15 +1002,15 @@
               "number": 103,
               "title_ar": "باب الحارسة",
               "title_en": "The Guardian's Door",
-              "words_ar": 2280,
+              "words_ar": 2310,
               "words_en": 3221,
               "file_ar": "data/chapters/valley/103.json",
               "file_en": "data/chapters/valley_en/103.json"
             },
             {
               "number": 104,
-              "title_ar": "وسادة نادر",
-              "title_en": "Nader's Pillow",
+              "title_ar": "وسادة تورين",
+              "title_en": "Torin's Pillow",
               "words_ar": 3242,
               "words_en": 3500,
               "file_ar": "data/chapters/valley/104.json",
@@ -1020,7 +1020,7 @@
               "number": 105,
               "title_ar": "الظل الزائد",
               "title_en": "The Extra Shadow",
-              "words_ar": 2060,
+              "words_ar": 2108,
               "words_en": 3409,
               "file_ar": "data/chapters/valley/105.json",
               "file_en": "data/chapters/valley_en/105.json"
@@ -1047,7 +1047,7 @@
               "number": 108,
               "title_ar": "غبار الوزن المفقود",
               "title_en": "Weight-Stealing Dust",
-              "words_ar": 2349,
+              "words_ar": 2350,
               "words_en": 3330,
               "file_ar": "data/chapters/valley/108.json",
               "file_en": "data/chapters/valley_en/108.json"
@@ -1056,7 +1056,7 @@
               "number": 109,
               "title_ar": "الجولة العاشرة المؤجلة",
               "title_en": "The Deferred Tenth Bout",
-              "words_ar": 2158,
+              "words_ar": 2159,
               "words_en": 3076,
               "file_ar": "data/chapters/valley/109.json",
               "file_en": "data/chapters/valley_en/109.json"
@@ -1074,7 +1074,7 @@
               "number": 111,
               "title_ar": "بصمة على الزجاج",
               "title_en": "Handprint on the Glass",
-              "words_ar": 3047,
+              "words_ar": 3048,
               "words_en": 3581,
               "file_ar": "data/chapters/valley/111.json",
               "file_en": "data/chapters/valley_en/111.json"
@@ -1083,7 +1083,7 @@
               "number": 112,
               "title_ar": "علامات الأم",
               "title_en": "A Mother's Signs",
-              "words_ar": 2272,
+              "words_ar": 2273,
               "words_en": 2873,
               "file_ar": "data/chapters/valley/112.json",
               "file_en": "data/chapters/valley_en/112.json"
@@ -1092,7 +1092,7 @@
               "number": 113,
               "title_ar": "مشبك السخام",
               "title_en": "The Soot Clamp",
-              "words_ar": 2097,
+              "words_ar": 2099,
               "words_en": 2836,
               "file_ar": "data/chapters/valley/113.json",
               "file_en": "data/chapters/valley_en/113.json"
@@ -1114,14 +1114,14 @@
           "name_ar": "الأرك السادس: عشيرة البرق والنار",
           "name_en": "Arc VI: Clan of Lightning and Fire",
           "blurb_ar": "صرح عشيرة البرق والنار، عين الشاهد لريم، شعلة سورا المطهرة، وملحمة بهو المرايا عند الشق الأزلي إلى جوار شين ورين.",
-          "words_ar": 82538,
+          "words_ar": 82627,
           "words_en": 97702,
           "chapters": [
             {
               "number": 115,
               "title_ar": "عين الشاهد",
               "title_en": "The Eye of the Witness",
-              "words_ar": 2103,
+              "words_ar": 2104,
               "words_en": 2859,
               "file_ar": "data/chapters/valley/115.json",
               "file_en": "data/chapters/valley_en/115.json"
@@ -1130,7 +1130,7 @@
               "number": 116,
               "title_ar": "المحابر الحديدية",
               "title_en": "Iron Inkwells",
-              "words_ar": 2094,
+              "words_ar": 2071,
               "words_en": 2768,
               "file_ar": "data/chapters/valley/116.json",
               "file_en": "data/chapters/valley_en/116.json"
@@ -1157,7 +1157,7 @@
               "number": 119,
               "title_ar": "وادي الضباب الجاذب",
               "title_en": "Valley of Pulling Mist",
-              "words_ar": 2393,
+              "words_ar": 2395,
               "words_en": 2941,
               "file_ar": "data/chapters/valley/119.json",
               "file_en": "data/chapters/valley_en/119.json"
@@ -1166,7 +1166,7 @@
               "number": 120,
               "title_ar": "ليلة كهف الصوان",
               "title_en": "Night in the Flint Cave",
-              "words_ar": 2203,
+              "words_ar": 2204,
               "words_en": 2650,
               "file_ar": "data/chapters/valley/120.json",
               "file_en": "data/chapters/valley_en/120.json"
@@ -1175,7 +1175,7 @@
               "number": 121,
               "title_ar": "كمين الحصى الزجاجي",
               "title_en": "The Vitrified Gravel Ambush",
-              "words_ar": 2353,
+              "words_ar": 2351,
               "words_en": 2949,
               "file_ar": "data/chapters/valley/121.json",
               "file_en": "data/chapters/valley_en/121.json"
@@ -1184,7 +1184,7 @@
               "number": 122,
               "title_ar": "سندان الحصن المهدم",
               "title_en": "The Ruined Foundry",
-              "words_ar": 2247,
+              "words_ar": 2283,
               "words_en": 2722,
               "file_ar": "data/chapters/valley/122.json",
               "file_en": "data/chapters/valley_en/122.json"
@@ -1193,7 +1193,7 @@
               "number": 123,
               "title_ar": "معبر المرساة الحجرية",
               "title_en": "The Anchor Crossing",
-              "words_ar": 2171,
+              "words_ar": 2176,
               "words_en": 2765,
               "file_ar": "data/chapters/valley/123.json",
               "file_en": "data/chapters/valley_en/123.json"
@@ -1202,7 +1202,7 @@
               "number": 124,
               "title_ar": "أرض الصقيع الأسود",
               "title_en": "Land of the Black Frost",
-              "words_ar": 2244,
+              "words_ar": 2232,
               "words_en": 2652,
               "file_ar": "data/chapters/valley/124.json",
               "file_en": "data/chapters/valley_en/124.json"
@@ -1211,7 +1211,7 @@
               "number": 125,
               "title_ar": "عقد صيد الجوائز",
               "title_en": "The Bounty Contract",
-              "words_ar": 2244,
+              "words_ar": 2246,
               "words_en": 2716,
               "file_ar": "data/chapters/valley/125.json",
               "file_en": "data/chapters/valley_en/125.json"
@@ -1220,7 +1220,7 @@
               "number": 126,
               "title_ar": "الجسور المعلقة",
               "title_en": "The Suspension Bridges",
-              "words_ar": 2250,
+              "words_ar": 2255,
               "words_en": 2619,
               "file_ar": "data/chapters/valley/126.json",
               "file_en": "data/chapters/valley_en/126.json"
@@ -1229,7 +1229,7 @@
               "number": 127,
               "title_ar": "برج هضبة الرماد",
               "title_en": "Tower on Ash Plateau",
-              "words_ar": 2193,
+              "words_ar": 2191,
               "words_en": 2815,
               "file_ar": "data/chapters/valley/127.json",
               "file_en": "data/chapters/valley_en/127.json"
@@ -1247,7 +1247,7 @@
               "number": 129,
               "title_ar": "نزع العصابة",
               "title_en": "Removing the Band",
-              "words_ar": 2180,
+              "words_ar": 2175,
               "words_en": 2586,
               "file_ar": "data/chapters/valley/129.json",
               "file_en": "data/chapters/valley_en/129.json"
@@ -1265,7 +1265,7 @@
               "number": 131,
               "title_ar": "الفانوس المحجوب",
               "title_en": "The Hooded Lantern",
-              "words_ar": 2169,
+              "words_ar": 2160,
               "words_en": 2676,
               "file_ar": "data/chapters/valley/131.json",
               "file_en": "data/chapters/valley_en/131.json"
@@ -1274,7 +1274,7 @@
               "number": 132,
               "title_ar": "جدار الجليد الكبريتي",
               "title_en": "Wall of Sulfur-Ice",
-              "words_ar": 2316,
+              "words_ar": 2320,
               "words_en": 2629,
               "file_ar": "data/chapters/valley/132.json",
               "file_en": "data/chapters/valley_en/132.json"
@@ -1283,7 +1283,7 @@
               "number": 133,
               "title_ar": "جاسوس الطاحونة",
               "title_en": "The Watermill Spy",
-              "words_ar": 2189,
+              "words_ar": 2185,
               "words_en": 2600,
               "file_ar": "data/chapters/valley/133.json",
               "file_en": "data/chapters/valley_en/133.json"
@@ -1292,7 +1292,7 @@
               "number": 134,
               "title_ar": "الرصيف الغارق",
               "title_en": "The Sunken Pier",
-              "words_ar": 2149,
+              "words_ar": 2151,
               "words_en": 2500,
               "file_ar": "data/chapters/valley/134.json",
               "file_en": "data/chapters/valley_en/134.json"
@@ -1301,7 +1301,7 @@
               "number": 135,
               "title_ar": "القرى المهجورة",
               "title_en": "The Deserted Villages",
-              "words_ar": 2145,
+              "words_ar": 2151,
               "words_en": 2444,
               "file_ar": "data/chapters/valley/135.json",
               "file_en": "data/chapters/valley_en/135.json"
@@ -1310,7 +1310,7 @@
               "number": 136,
               "title_ar": "حافة الشق الأزلي",
               "title_en": "Edge of the Eternal Rift",
-              "words_ar": 2080,
+              "words_ar": 2088,
               "words_en": 2438,
               "file_ar": "data/chapters/valley/136.json",
               "file_en": "data/chapters/valley_en/136.json"
@@ -1355,7 +1355,7 @@
               "number": 141,
               "title_ar": "المئة طيف واللوح السابع",
               "title_en": "A Hundred Phantoms and the Seventh Plate",
-              "words_ar": 2742,
+              "words_ar": 2752,
               "words_en": 4112,
               "file_ar": "data/chapters/valley/141.json",
               "file_en": "data/chapters/valley_en/141.json"
@@ -1382,7 +1382,7 @@
               "number": 144,
               "title_ar": "الرقيم والحزّ المثلث",
               "title_en": "The Tablet and the Triangular Notch",
-              "words_ar": 3701,
+              "words_ar": 3703,
               "words_en": 5050,
               "file_ar": "data/chapters/valley/144.json",
               "file_en": "data/chapters/valley_en/144.json"
@@ -1391,7 +1391,7 @@
               "number": 145,
               "title_ar": "مفترق الدرجات",
               "title_en": "The Pass Fork",
-              "words_ar": 2326,
+              "words_ar": 2354,
               "words_en": 2731,
               "file_ar": "data/chapters/valley/145.json",
               "file_en": "data/chapters/valley_en/145.json"
@@ -1409,7 +1409,7 @@
               "number": 147,
               "title_ar": "بهو العقود",
               "title_en": "The Hall of Contracts",
-              "words_ar": 2158,
+              "words_ar": 2153,
               "words_en": 2234,
               "file_ar": "data/chapters/valley/147.json",
               "file_en": "data/chapters/valley_en/147.json"
@@ -1427,7 +1427,7 @@
               "number": 149,
               "title_ar": "شهادة الدم الحر",
               "title_en": "Testimony of Free Blood",
-              "words_ar": 2097,
+              "words_ar": 2136,
               "words_en": 2518,
               "file_ar": "data/chapters/valley/149.json",
               "file_en": "data/chapters/valley_en/149.json"
