@@ -6,8 +6,8 @@
       "repo": "Moryjin/Vaelith",
       "name_ar": "فاليث (VÆLITH)",
       "name_en": "VÆLITH",
-      "tagline_ar": "الإصدار 1.1.0 «رين» — شجرة المهارات السماوية بتحريك بإصبع واحد، 9 أصوات تركيز حقيقية أوفلاين، 52 قالباً، و0 ثغرات على SonarQube",
-      "tagline_en": "v1.1.0 Ren — Celestial Skill Tree with 1-Finger Pan, 9 Real Offline Focus Sounds, 52 Templates & 0 SonarQube Issues",
+      "tagline_ar": "الإصدار 1.1.0 «رين»: تطبيق كتابة وملاحظات أوفلاين بـ 12 لغة، مع دفاتر حبر، و9 أصوات تركيز حقيقية، و52 قالباً، وشجرة مهارات سماوية.",
+      "tagline_en": "v1.1.0 Ren: Offline 12-language writing studio with ink notebooks, 9 real focus sounds, 52 templates, and a celestial skill tree.",
       "category": "productivity",
       "accent": "#A78BFA",
       "icon": "assets/icons/vaelith.png",
@@ -34,16 +34,16 @@
       "win_zip_url": "https://github.com/Moryjin/Vaelith/releases/download/v1.1.0/vaelith-v1.1.0-windows-x64-portable.zip",
       "win_zip_sha256": "162fef79cc6fd2a661616cd5919b6e8186aadea11e3b5bc5fa6f9500f1b1fec6",
       "highlights_ar": [
-        "شجرة مهارات سماوية جديدة بأسطرلاب 36 علامة وعدّاد حروف دقيق 100% وتحريك سلس بإصبع واحد",
-        "9 أصوات تركيز طبيعية حقيقية أوفلاين (مطر، أمواج، رياح، رعد، موقد نار، غابة، مقهى، وعاء تأمل، ضوضاء بنية)",
-        "مرسم الكتابة: 52 قالباً، الوضع البسيط، إدخال العنوان أولاً، مستند كلاسيكي، تدقيق محلي، وقارئ PDF بتقليب كتابي عرضي",
-        "تحصين أمني كامل بـ 0 ثغرات على SonarQube Cloud و0 إذن إنترنت وتشفير AES-256 لأندرويد وويندوز"
+        "شجرة مهارات سماوية بتحريك سلس بإصبع واحد وعدّاد حروف دقيق",
+        "9 أصوات تركيز طبيعية حقيقية تعمل دون إنترنت (مطر، أمواج، رياح، رعد، نار، غابة، مقهى، وعاء تأمل، ضوضاء بنية)",
+        "52 قالباً جاهزاً، والوضع البسيط، ووضع المستند الكلاسيكي، وقارئ PDF بتقليب كتابي عرضي",
+        "صفر إذن إنترنت، وتشفير AES-256، و0 ملاحظات مفتوحة على SonarQube لأندرويد وويندوز"
       ],
       "highlights_en": [
-        "Redesigned 36-tick Celestial Astrolabe Skill Tree with exact character tracking & smooth 1-finger pan",
-        "9 real open-licensed offline focus soundscapes (rain, ocean, wind, storm, fireplace, forest, café, singing bowl, brown noise)",
-        "Writer's Atelier: 52 templates, Simple Mode, Title-First entry, Classic Document, local proofreading & horizontal book-flip PDF",
-        "Hardened BIOMETRIC_STRONG lock, 0 open SonarQube Cloud issues & zero internet permission on Android & Windows"
+        "Celestial Astrolabe skill tree with smooth 1-finger panning and accurate character counts",
+        "9 real open-licensed offline focus sounds (rain, ocean, wind, storm, fireplace, forest, cafe, singing bowl, brown noise)",
+        "52 templates, Simple Mode, Classic Document layout, local proofreading, and horizontal book-flip PDF reader",
+        "Zero internet permission, BIOMETRIC_STRONG lock, AES-256 vault, and 0 open SonarQube issues on Android & Windows"
       ]
     },
     {
@@ -51,8 +51,8 @@
       "repo": "Moryjin/sakinah-islamic-library",
       "name_ar": "سكينة",
       "name_en": "Sakinah",
-      "tagline_ar": "المكتبة الإسلامية العربية الموقّعة أوفلاين (0% AI)",
-      "tagline_en": "0% AI Signed Offline Arabic Islamic Library",
+      "tagline_ar": "مكتبة إسلامية عربية موقّعة بقاعدة «لا سند، لا نص» وبلا ذكاء اصطناعي.",
+      "tagline_en": "Signed Arabic Islamic library built around source attribution and zero AI.",
       "category": "knowledge",
       "accent": "#B8860B",
       "icon": "assets/icons/sakinah.png",
@@ -71,16 +71,16 @@
       "aab_url": "https://github.com/Moryjin/sakinah-islamic-library/releases/download/v4.0.0/sakinah-v4.0.0-play.aab",
       "aab_sha256": "74cf3879bf7c10abc8521fd07b9071ea191643283ef46fed9b9efb654a2ad9f4",
       "highlights_ar": [
-        "القرآن الكريم كاملاً (114 سورة) + 48 كتاباً من التراث",
-        "كتب الحديث الصحيحة والأذكار والبحث الفوري أوفلاين",
-        "قبة مواقيت الصلاة الشمسية الحية وبوصلة قبلة 60fps",
-        "واجهة زجاجية نهاري/مظلم + شريط تنقل للتابلت"
+        "المصحف الكريم (114 سورة) وقارئ داخلي لـ 48 كتاباً من المكتبة الشاملة + مرجع ابن باز",
+        "صحيح البخاري وصحيح مسلم والأذكار ومخطط الختمة ووضع الحفظ",
+        "مواقيت الصلاة بالقبة الفلكية وبوصلة قبلة 60fps تعملان دون إنترنت",
+        "تصميم الزجاج السائل المظلم والنهاري مع شريط تنقّل جانبي للتابلت"
       ],
       "highlights_en": [
-        "Complete 114-Surah Quran and 48 curated classical Islamic books",
-        "Verified Hadith collections, Adhkar, and instant offline search",
-        "Live solar prayer dome and 60fps precision Qibla compass",
-        "Dark and Light glass UI with adaptive Tablet navigation"
+        "114-Surah Quran and in-app reader for 48 Shamela classics plus the Ibn Baz reference",
+        "Sahih al-Bukhari, Sahih Muslim, Adhkar, Khatmah planner, and tap-to-reveal Hifz mode",
+        "Offline astronomical prayer dome and 60fps Qibla compass",
+        "Dark and light Liquid Glass themes with an adaptive tablet navigation rail"
       ]
     },
     {
@@ -88,8 +88,8 @@
       "repo": "Moryjin/Zill",
       "name_ar": "ظل (Zill)",
       "name_en": "Zill",
-      "tagline_ar": "خصوصية بالتصميم. جاهز دون إنترنت — تصميم Obsidian Eclipse وغرف Wi-Fi LAN وبلوتوث وخزينة معزولة (0% AI)",
-      "tagline_en": "Private by design. Offline-Ready — Obsidian Eclipse UI, Wi-Fi LAN & Bluetooth rooms, isolated Vault (0% AI)",
+      "tagline_ar": "تطبيق مراسلة عربي بخصوصية واضحة وعمل دون إنترنت: غرف Wi-Fi LAN وبلوتوث، تشفير Google Tink، وخزينة خاصة (0% AI).",
+      "tagline_en": "Private by design and ready offline: Obsidian Eclipse UI, Wi-Fi LAN & Bluetooth rooms, Google Tink E2EE, and an isolated vault.",
       "category": "messaging",
       "accent": "#2DD4BF",
       "icon": "assets/icons/zill.png",
@@ -108,16 +108,16 @@
       "aab_url": "https://github.com/Moryjin/Zill/releases/download/v9.0.0/zill-v9.0.0-play.aab",
       "aab_sha256": "ddf82a28e6e8cbed771ed317d9c18172605370edb47b2a592f7fc72d90bed9be",
       "highlights_ar": [
-        "تصميم Obsidian Eclipse الفاخر (داكن / AMOLED / فاتح) بصفوف مسطّحة وفقاعات أوبسيديان-تيل وموجة صوتية تفاعلية 1x/1.5x/2x",
-        "غرف Wi-Fi LAN وبلوتوث مشفّرة دون إنترنت مع رادار اكتشاف فوري وطابور WorkManager",
-        "تشفير Google Tink، خزينة Night Amethyst بلوحة أرقام لمسية، وحماية FLAG_SECURE دائمة",
-        "100% خالٍ من AI والإعلانات، متوافق مع صفحات 16 KB (Android 15+) وتوقيع RSA-2048 دائم"
+        "واجهة Obsidian Eclipse بثلاث سمات (داكن، AMOLED، فاتح) وموجة صوتية تفاعلية بسرعة 1x و1.5x و2x",
+        "غرف Wi-Fi LAN وبلوتوث مشفّرة دون إنترنت مع رادار اكتشاف قريب وطابور WorkManager",
+        "تشفير Google Tink، وخزينة Night Amethyst بلوحة أرقام لمسية، وحماية شاشة FLAG_SECURE دائمة",
+        "بلا ذكاء اصطناعي ولا إعلانات، ومتوافق مع صفحات 16 KB على Android 15+ بتوقيع RSA-2048 دائم"
       ],
       "highlights_en": [
-        "Obsidian Eclipse UI (Dark / AMOLED / Light) with flat rows, Obsidian-Teal bubbles & interactive 1x/1.5x/2x voice waveforms",
-        "Offline encrypted Wi-Fi LAN & Bluetooth rooms with live sonar radar and WorkManager outbox",
-        "Google Tink E2EE, Night Amethyst Private Vault keypad, and permanent OS-level FLAG_SECURE",
-        "100% Zero-AI & Zero-Ads, Android 15+ 16 KB page aligned, permanent RSA-2048 signing"
+        "Obsidian Eclipse UI (Dark, AMOLED, Light) with flat rows and interactive 1x/1.5x/2x voice waveforms",
+        "Offline encrypted Wi-Fi LAN and Bluetooth rooms with nearby discovery and WorkManager outbox",
+        "Google Tink E2EE, Night Amethyst vault keypad, and permanent OS-level FLAG_SECURE",
+        "Zero AI and zero ads, Android 15+ 16 KB page aligned, signed with a permanent RSA-2048 key"
       ]
     }
   ]
