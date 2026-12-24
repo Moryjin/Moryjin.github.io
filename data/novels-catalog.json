@@ -7,8 +7,8 @@
   "total_arcs": 12,
   "total_chapters_per_lang": 196,
   "total_chapters_bilingual": 392,
-  "total_words_ar": 478917,
-  "total_words_en": 644171,
+  "total_words_ar": 478903,
+  "total_words_en": 644386,
   "novels": [
     {
       "id": "valley",
@@ -1450,8 +1450,8 @@
       "status_en": "Complete — 35 Chapters",
       "cover": "assets/covers/elegy.svg",
       "total_chapters": 35,
-      "total_words_ar": 101265,
-      "total_words_en": 131796,
+      "total_words_ar": 101249,
+      "total_words_en": 131793,
       "arcs": [
         {
           "id": "arc1",
@@ -1459,7 +1459,7 @@
           "name_ar": "الأرك الأول: فئة العجز",
           "name_en": "Arc I: Tier of Frailty",
           "blurb_ar": "ليل القطاع السادس، نوبات ضيق النفس، والوعد الصامت بأن لا يسمح لجسده بتحديد قيمته مجدداً.",
-          "words_ar": 17436,
+          "words_ar": 17437,
           "words_en": 23314,
           "chapters": [
             {
@@ -1475,7 +1475,7 @@
               "number": 2,
               "title_ar": "سحلية عند الجدار",
               "title_en": "A Lizard by the Wall",
-              "words_ar": 2928,
+              "words_ar": 2929,
               "words_en": 4080,
               "file_ar": "data/chapters/elegy/02.json",
               "file_en": "data/chapters/elegy_en/02.json"
@@ -1524,8 +1524,8 @@
           "name_ar": "الأرك الثاني: قرعة الدم",
           "name_en": "Arc II: Lottery of Blood",
           "blurb_ar": "إيقاظ قدرة إيريس البسيطة وعجزها عن شفاء أخيها، وانغماس كيران في خرائط البيولوجيا حتى نيل المنحة الوطنية.",
-          "words_ar": 20358,
-          "words_en": 26729,
+          "words_ar": 20330,
+          "words_en": 26721,
           "chapters": [
             {
               "number": 7,
@@ -1540,7 +1540,7 @@
               "number": 8,
               "title_ar": "خرائط مفتوحة",
               "title_en": "Open Maps",
-              "words_ar": 2951,
+              "words_ar": 2947,
               "words_en": 3697,
               "file_ar": "data/chapters/elegy/08.json",
               "file_en": "data/chapters/elegy_en/08.json"
@@ -1558,8 +1558,8 @@
               "number": 10,
               "title_ar": "حوار على السطح",
               "title_en": "Conversation on the Roof",
-              "words_ar": 2950,
-              "words_en": 3629,
+              "words_ar": 2948,
+              "words_en": 3630,
               "file_ar": "data/chapters/elegy/10.json",
               "file_en": "data/chapters/elegy_en/10.json"
             },
@@ -1567,7 +1567,7 @@
               "number": 11,
               "title_ar": "التشخيص المعاكس",
               "title_en": "The Reverse Diagnosis",
-              "words_ar": 2927,
+              "words_ar": 2928,
               "words_en": 4106,
               "file_ar": "data/chapters/elegy/11.json",
               "file_en": "data/chapters/elegy_en/11.json"
@@ -1576,7 +1576,7 @@
               "number": 12,
               "title_ar": "قاعة الاختبار الوطني",
               "title_en": "The National Examination Hall",
-              "words_ar": 2943,
+              "words_ar": 2941,
               "words_en": 3942,
               "file_ar": "data/chapters/elegy/12.json",
               "file_en": "data/chapters/elegy_en/12.json"
@@ -1585,8 +1585,8 @@
               "number": 13,
               "title_ar": "الحقيبة النظيفة",
               "title_en": "The Clean Satchel",
-              "words_ar": 2940,
-              "words_en": 4092,
+              "words_ar": 2919,
+              "words_en": 4083,
               "file_ar": "data/chapters/elegy/13.json",
               "file_en": "data/chapters/elegy_en/13.json"
             }
@@ -1598,15 +1598,15 @@
           "name_ar": "الأرك الثالث: المختبر الزجاجي",
           "name_en": "Arc III: The Glass Laboratory",
           "blurb_ar": "معهد هاليون، صداقة ماتيو كروز، تحذير البروفيسور أدريان سول، والتحالف البارد مع فيكتوريا لانغ حتى كسر اللهث.",
-          "words_ar": 23315,
-          "words_en": 30193,
+          "words_ar": 23365,
+          "words_en": 30230,
           "chapters": [
             {
               "number": 14,
               "title_ar": "الطابق الأعلى من الزجاج",
               "title_en": "The Top Floor of Glass",
-              "words_ar": 2980,
-              "words_en": 3940,
+              "words_ar": 2989,
+              "words_en": 3948,
               "file_ar": "data/chapters/elegy/14.json",
               "file_en": "data/chapters/elegy_en/14.json"
             },
@@ -1614,8 +1614,8 @@
               "number": 15,
               "title_ar": "يد الأستاذ المرهقة",
               "title_en": "The Professor's Weary Hand",
-              "words_ar": 2916,
-              "words_en": 3944,
+              "words_ar": 2922,
+              "words_en": 3948,
               "file_ar": "data/chapters/elegy/15.json",
               "file_en": "data/chapters/elegy_en/15.json"
             },
@@ -1623,8 +1623,8 @@
               "number": 16,
               "title_ar": "براءات الصيانة",
               "title_en": "Maintenance Patents",
-              "words_ar": 2933,
-              "words_en": 3900,
+              "words_ar": 2941,
+              "words_en": 3899,
               "file_ar": "data/chapters/elegy/16.json",
               "file_en": "data/chapters/elegy_en/16.json"
             },
@@ -1632,8 +1632,8 @@
               "number": 17,
               "title_ar": "السجينة ذات القوة الرفيعة",
               "title_en": "The Prisoner of High Power",
-              "words_ar": 2799,
-              "words_en": 3632,
+              "words_ar": 2816,
+              "words_en": 3651,
               "file_ar": "data/chapters/elegy/17.json",
               "file_en": "data/chapters/elegy_en/17.json"
             },
@@ -1641,7 +1641,7 @@
               "number": 18,
               "title_ar": "شاي منتصف الليل",
               "title_en": "Midnight Tea",
-              "words_ar": 2926,
+              "words_ar": 2924,
               "words_en": 3693,
               "file_ar": "data/chapters/elegy/18.json",
               "file_en": "data/chapters/elegy_en/18.json"
@@ -1650,8 +1650,8 @@
               "number": 19,
               "title_ar": "إعادة معايرة الغلاف",
               "title_en": "Recalibrating the Envelope",
-              "words_ar": 2907,
-              "words_en": 3546,
+              "words_ar": 2904,
+              "words_en": 3545,
               "file_ar": "data/chapters/elegy/19.json",
               "file_en": "data/chapters/elegy_en/19.json"
             },
@@ -1659,7 +1659,7 @@
               "number": 20,
               "title_ar": "نبضٌ بلا لُهاث",
               "title_en": "A Pulse Without Breathlessness",
-              "words_ar": 3050,
+              "words_ar": 3058,
               "words_en": 3659,
               "file_ar": "data/chapters/elegy/20.json",
               "file_en": "data/chapters/elegy_en/20.json"
@@ -1668,8 +1668,8 @@
               "number": 21,
               "title_ar": "الجبناء والخائفون",
               "title_en": "Cowards and the Afraid",
-              "words_ar": 2804,
-              "words_en": 3879,
+              "words_ar": 2811,
+              "words_en": 3887,
               "file_ar": "data/chapters/elegy/21.json",
               "file_en": "data/chapters/elegy_en/21.json"
             }
@@ -1681,14 +1681,14 @@
           "name_ar": "الأرك الرابع: ثمن الإصلاح",
           "name_en": "Arc IV: The Price of Mending",
           "blurb_ar": "انهيار توماس الصامت، الجرعة الناقصة، بيانات الألم في المختبر السفلي، وسقوط آخر مرساة إنسانية بالدم.",
-          "words_ar": 20285,
-          "words_en": 26349,
+          "words_ar": 20291,
+          "words_en": 26370,
           "chapters": [
             {
               "number": 22,
               "title_ar": "الانهيار الصامت لتوماس",
               "title_en": "The Silent Collapse of Thomas",
-              "words_ar": 2907,
+              "words_ar": 2904,
               "words_en": 4064,
               "file_ar": "data/chapters/elegy/22.json",
               "file_en": "data/chapters/elegy_en/22.json"
@@ -1697,7 +1697,7 @@
               "number": 23,
               "title_ar": "المختبر تحت الأرض",
               "title_en": "The Underground Laboratory",
-              "words_ar": 2845,
+              "words_ar": 2840,
               "words_en": 3660,
               "file_ar": "data/chapters/elegy/23.json",
               "file_en": "data/chapters/elegy_en/23.json"
@@ -1706,8 +1706,8 @@
               "number": 24,
               "title_ar": "الجرعة الناقصة",
               "title_en": "The Incomplete Dose",
-              "words_ar": 2976,
-              "words_en": 3795,
+              "words_ar": 2974,
+              "words_en": 3796,
               "file_ar": "data/chapters/elegy/24.json",
               "file_en": "data/chapters/elegy_en/24.json"
             },
@@ -1715,7 +1715,7 @@
               "number": 25,
               "title_ar": "بيانات الألم",
               "title_en": "The Data of Pain",
-              "words_ar": 2909,
+              "words_ar": 2899,
               "words_en": 3700,
               "file_ar": "data/chapters/elegy/25.json",
               "file_en": "data/chapters/elegy_en/25.json"
@@ -1724,8 +1724,8 @@
               "number": 26,
               "title_ar": "السؤال الأخير لصديق",
               "title_en": "A Friend's Final Question",
-              "words_ar": 2903,
-              "words_en": 3748,
+              "words_ar": 2909,
+              "words_en": 3754,
               "file_ar": "data/chapters/elegy/26.json",
               "file_en": "data/chapters/elegy_en/26.json"
             },
@@ -1733,8 +1733,8 @@
               "number": 27,
               "title_ar": "تضحيةٌ محسوبة",
               "title_en": "A Calculated Sacrifice",
-              "words_ar": 2849,
-              "words_en": 3578,
+              "words_ar": 2852,
+              "words_en": 3581,
               "file_ar": "data/chapters/elegy/27.json",
               "file_en": "data/chapters/elegy_en/27.json"
             },
@@ -1742,8 +1742,8 @@
               "number": 28,
               "title_ar": "عيادة القطاع السادس",
               "title_en": "The Sector Six Clinic",
-              "words_ar": 2896,
-              "words_en": 3804,
+              "words_ar": 2913,
+              "words_en": 3815,
               "file_ar": "data/chapters/elegy/28.json",
               "file_en": "data/chapters/elegy_en/28.json"
             }
@@ -1755,14 +1755,14 @@
           "name_ar": "الأرك الخامس: رثاء إنسان",
           "name_en": "Arc V: Elegy for a Human",
           "blurb_ar": "ما وراء الأسوار المعقمة، سداد الفاتورة الذهبية، رفض هانا الهادئ، وخبر مقتضب في الصفحة الرابعة يتجه غرباً.",
-          "words_ar": 19871,
-          "words_en": 25211,
+          "words_ar": 19826,
+          "words_en": 25158,
           "chapters": [
             {
               "number": 29,
               "title_ar": "ما وراء الأسوار المعقمة",
               "title_en": "Beyond the Sterilized Walls",
-              "words_ar": 2813,
+              "words_ar": 2811,
               "words_en": 3632,
               "file_ar": "data/chapters/elegy/29.json",
               "file_en": "data/chapters/elegy_en/29.json"
@@ -1772,7 +1772,7 @@
               "title_ar": "النموذج الأولي رقم 1",
               "title_en": "Prototype No. 1",
               "words_ar": 2848,
-              "words_en": 3774,
+              "words_en": 3780,
               "file_ar": "data/chapters/elegy/30.json",
               "file_en": "data/chapters/elegy_en/30.json"
             },
@@ -1780,8 +1780,8 @@
               "number": 31,
               "title_ar": "سداد الفاتورة الذهبية",
               "title_en": "Settling the Golden Invoice",
-              "words_ar": 2854,
-              "words_en": 3691,
+              "words_ar": 2851,
+              "words_en": 3689,
               "file_ar": "data/chapters/elegy/31.json",
               "file_en": "data/chapters/elegy_en/31.json"
             },
@@ -1789,8 +1789,8 @@
               "number": 32,
               "title_ar": "تجاوز المسوّدة الأولى",
               "title_en": "Beyond the First Draft",
-              "words_ar": 2831,
-              "words_en": 3486,
+              "words_ar": 2792,
+              "words_en": 3429,
               "file_ar": "data/chapters/elegy/32.json",
               "file_en": "data/chapters/elegy_en/32.json"
             },
@@ -1798,7 +1798,7 @@
               "number": 33,
               "title_ar": "العودة الأخيرة إلى القطاع السادس",
               "title_en": "The Final Return to Sector Six",
-              "words_ar": 2816,
+              "words_ar": 2814,
               "words_en": 3683,
               "file_ar": "data/chapters/elegy/33.json",
               "file_en": "data/chapters/elegy_en/33.json"
@@ -1807,7 +1807,7 @@
               "number": 34,
               "title_ar": "رثاء إنسان",
               "title_en": "Elegy for a Human",
-              "words_ar": 2805,
+              "words_ar": 2806,
               "words_en": 3608,
               "file_ar": "data/chapters/elegy/34.json",
               "file_en": "data/chapters/elegy_en/34.json"
@@ -1839,8 +1839,8 @@
       "status_en": "Complete — 12 Chapters",
       "cover": "assets/covers/queen.svg",
       "total_chapters": 12,
-      "total_words_ar": 19571,
-      "total_words_en": 23781,
+      "total_words_ar": 19573,
+      "total_words_en": 23999,
       "arcs": [
         {
           "id": "main",
@@ -1848,15 +1848,15 @@
           "name_ar": "القصة الكاملة",
           "name_en": "Act 1: Blood and Basalt",
           "blurb_ar": "",
-          "words_ar": 19571,
-          "words_en": 23781,
+          "words_ar": 19573,
+          "words_en": 23999,
           "chapters": [
             {
               "number": 1,
               "title_ar": "الدم الذي يتذكر",
               "title_en": "The Blood That Remembers",
-              "words_ar": 2026,
-              "words_en": 2739,
+              "words_ar": 2027,
+              "words_en": 2768,
               "file_ar": "data/chapters/queen/01.json",
               "file_en": "data/chapters/queen_en/01.json"
             },
@@ -1873,8 +1873,8 @@
               "number": 3,
               "title_ar": "الاسم الذي لا يرد",
               "title_en": "The Name That Does Not Answer",
-              "words_ar": 1842,
-              "words_en": 2289,
+              "words_ar": 1834,
+              "words_en": 2311,
               "file_ar": "data/chapters/queen/03.json",
               "file_en": "data/chapters/queen_en/03.json"
             },
@@ -1882,8 +1882,8 @@
               "number": 4,
               "title_ar": "ما الذي يشعر به الجسد",
               "title_en": "What the Body Feels",
-              "words_ar": 1727,
-              "words_en": 2090,
+              "words_ar": 1728,
+              "words_en": 2123,
               "file_ar": "data/chapters/queen/04.json",
               "file_en": "data/chapters/queen_en/04.json"
             },
@@ -1892,7 +1892,7 @@
               "title_ar": "أثر على الممر",
               "title_en": "A Trace Upon the Corridor",
               "words_ar": 1492,
-              "words_en": 1741,
+              "words_en": 1764,
               "file_ar": "data/chapters/queen/05.json",
               "file_en": "data/chapters/queen_en/05.json"
             },
@@ -1909,8 +1909,8 @@
               "number": 7,
               "title_ar": "رحمة على هيئة قفص",
               "title_en": "Mercy in the Shape of a Cage",
-              "words_ar": 1695,
-              "words_en": 1983,
+              "words_ar": 1693,
+              "words_en": 2004,
               "file_ar": "data/chapters/queen/07.json",
               "file_en": "data/chapters/queen_en/07.json"
             },
@@ -1918,7 +1918,7 @@
               "number": 8,
               "title_ar": "ما تبقى من اليد",
               "title_en": "What Remains of the Hand",
-              "words_ar": 1603,
+              "words_ar": 1604,
               "words_en": 1857,
               "file_ar": "data/chapters/queen/08.json",
               "file_en": "data/chapters/queen_en/08.json"
@@ -1928,7 +1928,7 @@
               "title_ar": "المملكة التي تسكن رأسي",
               "title_en": "The Kingdom That Inhabits My Head",
               "words_ar": 1553,
-              "words_en": 1839,
+              "words_en": 1866,
               "file_ar": "data/chapters/queen/09.json",
               "file_en": "data/chapters/queen_en/09.json"
             },
@@ -1945,8 +1945,8 @@
               "number": 11,
               "title_ar": "الكأس والباب",
               "title_en": "The Chalice and the Door",
-              "words_ar": 1548,
-              "words_en": 1810,
+              "words_ar": 1558,
+              "words_en": 1836,
               "file_ar": "data/chapters/queen/11.json",
               "file_en": "data/chapters/queen_en/11.json"
             },
@@ -1954,8 +1954,8 @@
               "number": 12,
               "title_ar": "لا تناديني أمي",
               "title_en": "Do Not Call Me Mother",
-              "words_ar": 1489,
-              "words_en": 1796,
+              "words_ar": 1488,
+              "words_en": 1833,
               "file_ar": "data/chapters/queen/12.json",
               "file_en": "data/chapters/queen_en/12.json"
             }
