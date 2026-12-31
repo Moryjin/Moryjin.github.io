@@ -1,5 +1,5 @@
-/* sw.js — Network-First App Shell & Offline-Resilient Lazy Chapter Cache for Moryjin Hub */
-const CACHE_NAME = 'moryjin-hub-v15';
+/* sw.js — Network-First App Shell Cache for Moryjin Hub */
+const CACHE_NAME = 'moryjin-hub-v16';
 const APP_SHELL = [
   './',
   './index.html',
@@ -7,7 +7,6 @@ const APP_SHELL = [
   './styles/tokens.css',
   './styles/layout.css',
   './styles/components.css',
-  './styles/reader.css',
   './js/main.js',
   './js/i18n.js',
   './js/theme.js',
@@ -15,16 +14,11 @@ const APP_SHELL = [
   './js/services/github-releases.js',
   './js/services/sha256-verifier.js',
   './js/services/qr-generator.js',
-  './js/services/novels-store.js',
   './js/views/home-view.js',
   './js/views/apps-view.js',
   './js/views/verify-view.js',
-  './js/views/novels-view.js',
-  './js/views/reader-view.js',
   './data/apps-fallback.json',
-  './data/novels-catalog.json',
   './assets/icons/moryjin-hub.svg',
-  './assets/covers/valley.svg',
 ];
 
 self.addEventListener('install', (event) => {
@@ -59,7 +53,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first with revalidation so live deploys & novel updates appear immediately,
+  // Network-first with revalidation so live deploys appear immediately,
   // while seamlessly falling back to cache when offline.
   event.respondWith(
     fetch(new Request(req, { cache: 'no-cache' }))

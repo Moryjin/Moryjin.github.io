@@ -1,11 +1,10 @@
 /**
- * main.js — Moryjin Hub 2-in-1 Entry Point, Router, View Transitions & Accessibility Focus Routing
+ * main.js — Moryjin Hub Entry Point, Router, View Transitions & Accessibility Focus Routing
  */
 import { iconSvg } from './icons.js';
 import { getSavedLang, setSavedLang, t } from './i18n.js';
 import { initThemeSync, toggleColorScheme } from './theme.js';
 import { loadAppsWithLiveSync } from './services/github-releases.js';
-import { createNovelsStore } from './services/novels-store.js';
 import { renderHomeView } from './views/home-view.js';
 import {
   renderAppsView,
@@ -13,15 +12,11 @@ import {
   populateAppDialog,
 } from './views/apps-view.js';
 import { renderVerifyView } from './views/verify-view.js';
-import { renderNovelsView } from './views/novels-view.js';
-import { renderReaderView } from './views/reader-view.js';
 
 const state = {
   lang: getSavedLang(),
   apps: [],
   syncStatus: 'fallback',
-  catalog: null,
-  novelsStore: createNovelsStore(),
 };
 
 const mainEl = document.getElementById('main-view');
@@ -65,15 +60,6 @@ function parseRoute() {
   if (parts.length === 0) return { view: 'home' };
   if (parts[0] === 'apps') return { view: 'apps' };
   if (parts[0] === 'verify') return { view: 'verify' };
-  if (parts[0] === 'novels') return { view: 'novels', novelId: parts[1] || null };
-  if (parts[0] === 'read' && parts[1]) {
-    return {
-      view: 'reader',
-      novelId: parts[1],
-      chapterNumber: Number(parts[2]) || 1,
-      chapterLang: parts[3] === 'en' ? 'en' : 'ar',
-    };
-  }
   return { view: 'home' };
 }
 
@@ -93,7 +79,6 @@ function paintChrome() {
   const navMap = {
     home: ['home', t(lang, 'navHome')],
     apps: ['apps', t(lang, 'navApps')],
-    novels: ['book', t(lang, 'navNovels')],
     verify: ['shield', t(lang, 'navVerify')],
   };
   document.querySelectorAll('[data-nav]').forEach((link) => {
@@ -118,20 +103,14 @@ function paintChrome() {
 }
 
 function updateActiveNav(view) {
-  const mapped = view === 'reader' ? 'novels' : view;
   document.querySelectorAll('[data-nav]').forEach((link) => {
-    if (link.dataset.nav === mapped) link.setAttribute('aria-current', 'page');
+    if (link.dataset.nav === view) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
 }
 
 async function renderCurrentRoute({ routeFocus = true } = {}) {
-  if (!state.catalog || state.apps.length === 0) return;
-
-  if (typeof window.__moryjinReaderCleanup === 'function') {
-    window.__moryjinReaderCleanup();
-    window.__moryjinReaderCleanup = null;
-  }
+  if (state.apps.length === 0) return;
 
   const route = parseRoute();
   updateActiveNav(route.view);
@@ -140,14 +119,8 @@ async function renderCurrentRoute({ routeFocus = true } = {}) {
     lang: state.lang,
     apps: state.apps,
     syncStatus: state.syncStatus,
-    catalog: state.catalog,
-    novelsStore: state.novelsStore,
     openAppDialog,
     copyText,
-    selectedNovelId: route.novelId,
-    novelId: route.novelId,
-    chapterNumber: route.chapterNumber,
-    chapterLang: route.chapterLang,
   };
 
   const applyView = async () => {
@@ -160,15 +133,8 @@ async function renderCurrentRoute({ routeFocus = true } = {}) {
     } else if (route.view === 'verify') {
       document.title = `${t(state.lang, 'navVerify')} | ${t(state.lang, 'siteName')}`;
       renderVerifyView(mainEl, ctx);
-    } else if (route.view === 'novels') {
-      document.title = `${t(state.lang, 'navNovels')} | ${t(state.lang, 'siteName')}`;
-      renderNovelsView(mainEl, ctx);
-    } else if (route.view === 'reader') {
-      await renderReaderView(mainEl, ctx);
     }
-    if (route.view !== 'reader') {
-      window.scrollTo({ top: 0, behavior: 'instant' });
-    }
+    window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
   const focusHeading = () => {
@@ -177,8 +143,7 @@ async function renderCurrentRoute({ routeFocus = true } = {}) {
     if (h1) h1.focus({ preventScroll: true });
   };
 
-  // Same-Document View Transitions with progressive fallback (Modern Web Guidance)
-  if (typeof document.startViewTransition === 'function' && route.view !== 'reader') {
+  if (typeof document.startViewTransition === 'function') {
     const transition = document.startViewTransition(applyView);
     transition.finished.finally(focusHeading);
   } else {
@@ -206,14 +171,9 @@ async function bootstrap() {
     dialogEl?.close();
   });
 
-  // Load local verified data immediately (zero blocking external calls)
-  const [appsRes, catalogRes] = await Promise.all([
-    fetch('data/apps-fallback.json').then((r) => r.json()),
-    fetch('data/novels-catalog.json').then((r) => r.json()),
-  ]);
-
+  // Load local verified app manifest immediately (zero blocking external calls)
+  const appsRes = await fetch('data/apps-fallback.json').then((r) => r.json());
   state.apps = appsRes.apps || [];
-  state.catalog = catalogRes;
   await renderCurrentRoute({ routeFocus: false });
 
   window.addEventListener('hashchange', () => renderCurrentRoute({ routeFocus: true }));
@@ -223,10 +183,7 @@ async function bootstrap() {
   if (synced.status !== 'fallback') {
     state.apps = synced.apps;
     state.syncStatus = synced.status;
-    const current = parseRoute().view;
-    if (current === 'home' || current === 'apps' || current === 'verify') {
-      renderCurrentRoute({ routeFocus: false });
-    }
+    renderCurrentRoute({ routeFocus: false });
   }
 
   // Register offline PWA Service Worker cleanly (bypass HTTP cache on sw.js update checks)

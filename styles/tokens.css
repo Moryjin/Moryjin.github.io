@@ -3,49 +3,6 @@
  * Zero purple/neon clichés. Singular burnished-gold accent + semantic emerald for verification.
  */
 
-@font-face {
-  font-family: 'Amiri';
-  src: url('../assets/fonts/Amiri-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Amiri';
-  src: url('../assets/fonts/Amiri-Bold.ttf') format('truetype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Amiri';
-  src: url('../assets/fonts/Amiri-Italic.ttf') format('truetype');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Crimson Text';
-  src: url('../assets/fonts/CrimsonText-Regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Crimson Text';
-  src: url('../assets/fonts/CrimsonText-Bold.ttf') format('truetype');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Crimson Text';
-  src: url('../assets/fonts/CrimsonText-Italic.ttf') format('truetype');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
 :root {
   color-scheme: light dark;
 
@@ -91,8 +48,6 @@
   /* Fonts */
   --font-ui: 'Cairo', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
   --font-ui-en: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-literary-ar: 'Amiri', Georgia, serif;
-  --font-literary-en: 'Crimson Text', Georgia, serif;
   --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
 
   /* Geometry & Motion */

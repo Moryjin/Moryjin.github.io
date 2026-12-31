@@ -1,4 +1,4 @@
-/* components.css — Tactile Buttons, App Store Cards, Native <dialog>, SHA-256 Verifier, QR & Novels UI */
+/* components.css — Tactile Buttons, App Store Cards, Native <dialog>, SHA-256 Verifier & QR UI */
 
 .eyebrow {
   display: inline-flex;
@@ -424,126 +424,14 @@ dialog.hub-dialog::backdrop {
   background: var(--bg-subtle);
 }
 
-/* Novels Wing Cards & Arcs */
-.novel-card {
-  display: flex;
-  flex-direction: column;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border-hairline);
-  box-shadow: var(--shadow-card), var(--glass-rim);
-  transition: transform 0.24s var(--ease-spring), border-color 0.24s ease;
-}
-
-.novel-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--accent-border);
-}
-
-.novel-card__cover-wrap {
-  aspect-ratio: 3 / 4;
-  max-height: 360px;
-  overflow: hidden;
-  background: var(--bg-subtle);
-}
-
-.novel-card__cover {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.novel-card__body {
-  padding: 22px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  gap: 12px;
-}
-
-.novel-card__title {
-  margin: 0;
-  font-family: var(--font-literary-ar);
-  font-size: 1.55rem;
-  line-height: 1.25;
-}
-
-html[lang="en"] .novel-card__title {
-  font-family: var(--font-literary-en);
-}
-
-.novel-card__desc {
-  margin: 0;
-  font-size: 0.92rem;
-  color: var(--ink-secondary);
-  flex: 1;
-}
-
-/* Arcs Accordion & Chapter List (content-visibility: auto for 160-ch smoothness) */
-.arc-block {
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border-hairline);
-  background: var(--bg-elevated);
-  overflow: hidden;
-  margin-block-end: 14px;
-}
-
-.arc-trigger {
-  width: 100%;
-  min-block-size: 56px;
-  padding: 16px 20px;
-  border: 0;
-  background: transparent;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  text-align: start;
-  cursor: pointer;
-}
-
-.arc-trigger:hover {
-  background: var(--bg-subtle);
-}
-
-.arc-trigger svg {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-  transition: transform 0.2s var(--ease-spring);
-}
-
-.arc-trigger[aria-expanded="true"] svg {
-  transform: rotate(180deg);
-}
-
-.chapter-link svg {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-}
-
-.arc-chapters {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 10px;
-  padding: 0 18px 18px;
-  content-visibility: auto;
-  contain-intrinsic-size: 280px;
-}
-
-.arc-chapters[hidden] {
-  display: none;
-}
-
-.chapter-link {
+/* Quick Action Link (Hero Aside) */
+.quick-link {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   min-block-size: 46px;
-  padding: 10px 14px;
+  padding: 12px 14px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-hairline);
   background: var(--bg-subtle);
@@ -551,49 +439,15 @@ html[lang="en"] .novel-card__title {
   transition: border-color 0.18s ease, background-color 0.18s ease;
 }
 
-.chapter-link:hover {
-  border-color: var(--accent-border);
-  background: var(--accent-soft);
-}
-
-/* Character & Lore Cards */
-.dossier-card {
-  padding: 22px;
-  border-radius: var(--radius-md);
-  background: var(--bg-elevated);
-  border: 1px solid var(--border-hairline);
-  display: grid;
-  gap: 12px;
-}
-
-.dossier-card__head {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.monogram {
-  width: 46px;
-  height: 46px;
-  border-radius: 12px;
-  background: var(--accent-soft);
-  border: 1px solid var(--accent-border);
-  color: var(--accent);
-  font-family: var(--font-literary-ar);
-  font-size: 1.3rem;
-  font-weight: 700;
-  display: grid;
-  place-items: center;
+.quick-link svg {
+  width: 18px;
+  height: 18px;
   flex-shrink: 0;
 }
 
-.dossier-quote {
-  margin: 0;
-  padding-inline-start: 12px;
-  border-inline-start: 2px solid var(--accent);
-  color: var(--ink-secondary);
-  font-style: italic;
-  font-size: 0.9rem;
+.quick-link:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
 }
 
 /* Status Toast */

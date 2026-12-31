@@ -1,7 +1,7 @@
 {
-  "name": "بَوَّابَة موري — Moryjin Hub",
+  "name": "بوابة موري — Moryjin Hub",
   "short_name": "Moryjin Hub",
-  "description": "متجر تطبيقات Moryjin الرسمية الموقّعة أوفلاين + مكتبة روايات الموري فيرس الثلاث ثنائية اللغة.",
+  "description": "متجر تطبيقات Moryjin الرسمية الموقّعة أوفلاين مع فاحص SHA-256 محلي ورموز QR.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0b0a09",

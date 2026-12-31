@@ -290,12 +290,6 @@ h1[tabindex="-1"]:focus {
   gap: 22px;
 }
 
-.novels-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-}
-
 .cards-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -336,7 +330,7 @@ h1[tabindex="-1"]:focus {
   .hero-split {
     grid-template-columns: 1fr;
   }
-  .novels-grid, .cards-3 {
+  .cards-3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -350,7 +344,7 @@ h1[tabindex="-1"]:focus {
     order: 3;
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 4px;
     padding: 4px;
   }
@@ -371,7 +365,7 @@ h1[tabindex="-1"]:focus {
   .hero-lead, .hero-aside {
     padding: 24px 20px;
   }
-  .apps-grid, .novels-grid, .cards-3 {
+  .apps-grid, .cards-3 {
     grid-template-columns: 1fr;
   }
 }

@@ -14,8 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Run Unit & Catalog Integrity Tests
-        run: node --test tests/verifier.test.mjs tests/releases.test.mjs tests/qr.test.mjs tests/catalog.test.mjs
+      - name: Run Unit Tests
+        run: node --test tests/verifier.test.mjs tests/releases.test.mjs tests/qr.test.mjs
       - name: Zero-AI & Clean Markup Gate
         run: |
           if grep -rnE "generativelanguage\.googleapis\.com|api\.openai\.com|anthropic\.com/v1" js/ index.html; then
